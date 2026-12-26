@@ -24,7 +24,34 @@ The asphalt runway takes light aircraft of up to 10 tonnes, such as the An-2, An
 
 Sources, in Ukrainian: [Wikipedia](https://uk.wikipedia.org/wiki/%D0%94%D1%80%D0%BE%D0%B3%D0%BE%D0%B1%D0%B8%D1%87_%28%D0%B0%D0%B5%D1%80%D0%BE%D0%B4%D1%80%D0%BE%D0%BC%29), [Zmistovno: history of the airfield](https://web.archive.org/web/20190630045713/http://zmistovno.com.ua/?p=2564), [d-nk.com.ua on the lease](https://web.archive.org/web/20190809232427/https://d-nk.com.ua/aerodrom-zapracyuye-povnocinno/). They describe the airfield as it was before 2022.
 
-@@SHOTS@@
+## Screenshots
+
+**X-Plane 12**
+
+![Airfield from the air: asphalt runway 03L/21R, apron and the grass runway beside it](docs/overview.jpg)
+
+| | |
+|---|---|
+| ![Control tower with the red porch](docs/tower.jpg) | ![Entrance gate with the airfield's name](docs/gate.jpg) |
+| ![Tower, sheds and the access road](docs/yard.jpg) | ![Field from the road side, with the sheds on the left](docs/field.jpg) |
+| ![Apron with the taxi line](docs/apron.jpg) | ![Aircraft at a stand, with the service ladder behind it](docs/stand.jpg) |
+| ![Threshold of runway 03L](docs/runway.jpg) | ![Entrance gate at sunset](docs/sunset.jpg) |
+
+The ground imagery, the town and the traffic around the airfield come from other add-ons (XP Map Enhancement, simHeaven). The aircraft are not part of the package.
+
+**Microsoft Flight Simulator 2024**
+
+![Airfield from the air: asphalt runway, apron and the village behind them](docs/msfs_overview.jpg)
+
+| | |
+|---|---|
+| ![Control tower with the red porch](docs/msfs_tower.jpg) | ![Entrance gate with the airfield's name](docs/msfs_gate.jpg) |
+| ![Tower, sheds and the fuel truck](docs/msfs_yard.jpg) | ![Sheds along the access road](docs/msfs_sheds.jpg) |
+| ![Weather station](docs/msfs_weather_station.jpg) | ![Asphalt apron with a taxi line, a tow bar and an aircraft at its stand](docs/msfs_stand.jpg) |
+| ![Threshold of runway 03L](docs/msfs_runway.jpg) | ![The airfield at dusk](docs/msfs_night.jpg) |
+
+The parked aircraft and the ground crew are placed by the simulator and are not part of the package.
+
 ## Install
 
 Download the file for your simulator from the [latest release](https://github.com/501NotImplemented/UKMD_Drohobych_Scenery_Pack/releases/latest).
@@ -52,7 +79,7 @@ The MSFS version is generated from the X-Plane one, so the layout is the same. S
 |---|---|
 | Objects and the fence of the standard X-Plane library | Similar objects from UA_Airfields_Library, or simple models made for this package, in the same places |
 | Forests, bushes and single trees | MSFS vegetation of a similar kind; the exact trees differ |
-| Glass that is lit at night is transparent by day | Dark opaque glass, because MSFS does not light a transparent pane |
+| The floodlight on the tower lights the ground at night | The lamp glows but does not light the ground; the windows stay dark |
 | Elevation 879 ft | 898.5 ft, to match the MSFS terrain |
 
 Not carried over: the air start unit, the airport beacon, the painted marks of the grass runway and the worn tracks in the grass. Taxi routes for AI and ATC are included but have not been tested.
