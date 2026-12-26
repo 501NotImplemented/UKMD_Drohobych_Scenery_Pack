@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ModelInfo version="1.1" guid="{8e20aece-2d1d-5e3e-9a06-66f9e34db6cb}">
+	<LODS>
+		<LOD minSize="0" modelFile="ukrh_drohobych_gate_LOD0.gltf"/>
+	</LODS>
+</ModelInfo>

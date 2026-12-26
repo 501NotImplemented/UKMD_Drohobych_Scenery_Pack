@@ -1,0 +1,3440 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- written by WED 2.7.2-r1 -->
+<doc>
+  <objects>
+    <object class="WED_Root" id="1" parent_id="0">
+      <children>
+        <child id="2"/>
+        <child id="3"/>
+        <child id="4"/>
+      </children>
+      <hierarchy name="root"/>
+    </object>
+    <object class="WED_SimpleBoundaryNode" id="393" parent_id="389">
+      <children/>
+      <hierarchy name="Point 0/3" locked="0" hidden="0"/>
+      <point latitude="49.361021950" longitude="23.563441988"/>
+    </object>
+    <object class="WED_Select" id="2" parent_id="1">
+      <children/>
+      <hierarchy name="selection"/>
+      <selection/>
+    </object>
+    <object class="WED_KeyObjects" id="3" parent_id="1">
+      <children/>
+      <hierarchy name="choices"/>
+      <keys>
+        <key name="airport" id="5"/>
+      </keys>
+    </object>
+    <object class="WED_PolygonPlacement" id="387" parent_id="388">
+      <children>
+        <child id="389"/>
+      </children>
+      <hierarchy name="area_2.pol" locked="0" hidden="0"/>
+      <polygon_placement heading="34.52" resource="lib/airport/ground/terrain_FX/lawn_tracks/area_2.pol"/>
+    </object>
+    <object class="WED_Group" id="4" parent_id="1">
+      <children>
+        <child id="5"/>
+      </children>
+      <hierarchy name="world" locked="0" hidden="0"/>
+    </object>
+    <object class="WED_Airport" id="5" parent_id="4">
+      <children>
+        <child id="6"/>
+        <child id="10"/>
+        <child id="11"/>
+        <child id="12"/>
+        <child id="16"/>
+        <child id="17"/>
+        <child id="18"/>
+        <child id="158"/>
+        <child id="394"/>
+        <child id="428"/>
+        <child id="181"/>
+        <child id="280"/>
+        <child id="285"/>
+        <child id="370"/>
+        <child id="388"/>
+      </children>
+      <hierarchy name="Drohobych" locked="0" hidden="0"/>
+      <airport kind="Airport" elevation="268.2" has_atc="0" icao="XUK001B" always_flatten="1" drive_on_left="0" scenery_id="110207"/>
+      <meta_data>
+        <meta_data_entry pair="city,Drohobych"/>
+        <meta_data_entry pair="country,UKR"/>
+        <meta_data_entry pair="gui_label,3D"/>
+        <meta_data_entry pair="icao_code,UKMD"/>
+        <meta_data_entry pair="state,Lviv"/>
+      </meta_data>
+    </object>
+    <object class="WED_Group" id="6" parent_id="5">
+      <children>
+        <child id="157"/>
+      </children>
+      <hierarchy name="ATC" locked="0" hidden="0"/>
+    </object>
+    <object class="WED_ObjPlacement" id="407" parent_id="394">
+      <children/>
+      <hierarchy name="Dumpster_30Y_empty_1.obj" locked="0" hidden="0"/>
+      <point latitude="49.361381059" longitude="23.566752550" heading="316.89"/>
+      <obj_placement custom_msl="0" msl="0.0" resource="lib/street/waste_management/Dumpster_30Y_empty_1.obj" show_level="2 A lot"/>
+    </object>
+    <object class="WED_ObjPlacement" id="401" parent_id="394">
+      <children/>
+      <hierarchy name="Air_Start_1.obj" locked="0" hidden="0"/>
+      <point latitude="49.361799065" longitude="23.565304715" heading="32.27"/>
+      <obj_placement custom_msl="0" msl="0.0" resource="lib/airport/Ramp_Equipment/Air_Start_1.obj" show_level="2 A lot"/>
+    </object>
+    <object class="WED_Group" id="10" parent_id="5">
+      <children>
+        <child id="114"/>
+        <child id="120"/>
+        <child id="128"/>
+        <child id="135"/>
+      </children>
+      <hierarchy name="Markings" locked="0" hidden="0"/>
+    </object>
+    <object class="WED_Group" id="11" parent_id="5">
+      <children>
+        <child id="151"/>
+        <child id="152"/>
+        <child id="153"/>
+        <child id="154"/>
+      </children>
+      <hierarchy name="Ramp Starts" locked="0" hidden="0"/>
+    </object>
+    <object class="WED_Group" id="12" parent_id="5">
+      <children>
+        <child id="19"/>
+        <child id="22"/>
+        <child id="25"/>
+      </children>
+      <hierarchy name="Runways" locked="0" hidden="0"/>
+    </object>
+    <object class="WED_ObjPlacement" id="405" parent_id="394">
+      <children/>
+      <hierarchy name="car_static.obj" locked="0" hidden="0"/>
+      <point latitude="49.362015866" longitude="23.565355327" heading="23.56"/>
+      <obj_placement custom_msl="0" msl="0.0" resource="lib/cars/car_static.obj" show_level="2 A lot"/>
+    </object>
+    <object class="WED_Group" id="16" parent_id="5">
+      <children>
+        <child id="26"/>
+        <child id="32"/>
+        <child id="54"/>
+        <child id="64"/>
+        <child id="85"/>
+        <child id="90"/>
+        <child id="95"/>
+      </children>
+      <hierarchy name="Taxiways" locked="0" hidden="0"/>
+    </object>
+    <object class="WED_Group" id="17" parent_id="5">
+      <children>
+        <child id="100"/>
+        <child id="155"/>
+      </children>
+      <hierarchy name="Tower, Beacon and Boundaries" locked="0" hidden="0"/>
+    </object>
+    <object class="WED_Group" id="18" parent_id="5">
+      <children>
+        <child id="156"/>
+      </children>
+      <hierarchy name="Windsocks" locked="0" hidden="0"/>
+    </object>
+    <object class="WED_Runway" id="19" parent_id="12">
+      <children>
+        <child id="20"/>
+        <child id="21"/>
+      </children>
+      <hierarchy name="03L/21R" locked="0" hidden="0"/>
+      <line width="21.00"/>
+      <runway surface="Asphalt L Worn" shoulder="None" shoulder_width="0.0" roughness="0.25" center_lites="0" edge_lites="None" distance_signs="0" displaced1="0.0" blastpad1="0.0" markings1="Visual" app_lites1="None" TDZL1="0" REIL1="None" displaced2="0.0" blastpad2="0.0" markings2="Visual" app_lites2="None" TDZL2="0" REIL2="None"/>
+    </object>
+    <object class="WED_ObjPlacement" id="403" parent_id="394">
+      <children/>
+      <hierarchy name="traffic_cone_stack_2.obj" locked="0" hidden="0"/>
+      <point latitude="49.362061043" longitude="23.565492345" heading="0.0"/>
+      <obj_placement custom_msl="0" msl="0.0" resource="lib/airport/Ramp_Equipment/traffic_cone_stack_2.obj" show_level="2 A lot"/>
+    </object>
+    <object class="WED_RunwayNode" id="20" parent_id="19">
+      <children/>
+      <hierarchy name="unnamed entity" locked="0" hidden="0"/>
+      <point latitude="49.363924120" longitude="23.564923210"/>
+    </object>
+    <object class="WED_RunwayNode" id="21" parent_id="19">
+      <children/>
+      <hierarchy name="unnamed entity" locked="0" hidden="0"/>
+      <point latitude="49.370593200" longitude="23.571966970"/>
+    </object>
+    <object class="WED_Runway" id="22" parent_id="12">
+      <children>
+        <child id="23"/>
+        <child id="24"/>
+      </children>
+      <hierarchy name="03R/21L" locked="0" hidden="0"/>
+      <line width="20.00"/>
+      <runway surface="Grass" shoulder="None" shoulder_width="0.0" roughness="0.0" center_lites="0" edge_lites="None" distance_signs="0" displaced1="0.0" blastpad1="0.0" markings1="None" app_lites1="None" TDZL1="0" REIL1="None" displaced2="0.0" blastpad2="0.0" markings2="None" app_lites2="None" TDZL2="0" REIL2="None"/>
+    </object>
+    <object class="WED_RunwayNode" id="23" parent_id="22">
+      <children/>
+      <hierarchy name="unnamed entity" locked="0" hidden="0"/>
+      <point latitude="49.365079020" longitude="23.565669250"/>
+    </object>
+    <object class="WED_ObjPlacement" id="487" parent_id="388">
+      <children/>
+      <hierarchy name="single_6.obj" locked="0" hidden="0"/>
+      <point latitude="49.364569352" longitude="23.566769000" heading="48.52"/>
+      <obj_placement custom_msl="0" msl="0.0" resource="lib/airport/ground/terrain_FX/lawn_tracks/single_6.obj" show_level="1 Default"/>
+    </object>
+    <object class="WED_RunwayNode" id="24" parent_id="22">
+      <children/>
+      <hierarchy name="unnamed entity" locked="0" hidden="0"/>
+      <point latitude="49.369524940" longitude="23.570364970"/>
+    </object>
+    <object class="WED_Helipad" id="25" parent_id="12">
+      <children/>
+      <hierarchy name="H1" locked="0" hidden="0"/>
+      <point latitude="49.364317700" longitude="23.567545780" heading="304.40" width="5.0" length="5.0"/>
+      <helipad surface="Asphalt L Worn" markings="Default" shoulder="None" roughness="0.0" lights="None"/>
+    </object>
+    <object class="WED_ObjPlacement" id="481" parent_id="388">
+      <children/>
+      <hierarchy name="single_4.obj" locked="0" hidden="0"/>
+      <point latitude="49.370893600" longitude="23.573197454" heading="37.52"/>
+      <obj_placement custom_msl="0" msl="0.0" resource="lib/airport/ground/terrain_FX/lawn_tracks/single_4.obj" show_level="1 Default"/>
+    </object>
+    <object class="WED_Taxiway" id="26" parent_id="16">
+      <children>
+        <child id="27"/>
+      </children>
+      <hierarchy name="Taxiway 2" locked="0" hidden="0"/>
+      <taxiway surface="Grass" roughness="0.50" heading="33.00"/>
+    </object>
+    <object class="WED_AirportChain" id="27" parent_id="26">
+      <children>
+        <child id="28"/>
+        <child id="29"/>
+        <child id="30"/>
+        <child id="31"/>
+      </children>
+      <hierarchy name="unnamed entity" locked="0" hidden="0"/>
+      <airport_chain closed="1"/>
+    </object>
+    <object class="WED_ObjPlacement" id="411" parent_id="394">
+      <children/>
+      <hierarchy name="barrel_open.obj" locked="0" hidden="0"/>
+      <point latitude="49.364188295" longitude="23.567683462" heading="0.0"/>
+      <obj_placement custom_msl="0" msl="0.0" resource="lib/industrial_area/goods/barrel_open.obj" show_level="1 Default"/>
+    </object>
+    <object class="WED_AirportNode" id="28" parent_id="27">
+      <children/>
+      <hierarchy name="unnamed entity" locked="0" hidden="0"/>
+      <point latitude="49.365132780" longitude="23.566031120" split="0" ctrl_latitude_lo="0.0" ctrl_longitude_lo="0.0" ctrl_latitude_hi="0.0" ctrl_longitude_hi="0.0"/>
+      <markings/>
+    </object>
+    <object class="WED_AirportNode" id="29" parent_id="27">
+      <children/>
+      <hierarchy name="unnamed entity" locked="0" hidden="0"/>
+      <point latitude="49.365174530" longitude="23.565932330" split="0" ctrl_latitude_lo="0.0" ctrl_longitude_lo="0.0" ctrl_latitude_hi="0.0" ctrl_longitude_hi="0.0"/>
+      <markings/>
+    </object>
+    <object class="WED_ObjPlacement" id="485" parent_id="388">
+      <children/>
+      <hierarchy name="single_6.obj" locked="0" hidden="0"/>
+      <point latitude="49.370822721" longitude="23.573306951" heading="21.52"/>
+      <obj_placement custom_msl="0" msl="0.0" resource="lib/airport/ground/terrain_FX/lawn_tracks/single_6.obj" show_level="1 Default"/>
+    </object>
+    <object class="WED_AirportNode" id="30" parent_id="27">
+      <children/>
+      <hierarchy name="unnamed entity" locked="0" hidden="0"/>
+      <point latitude="49.365087110" longitude="23.565841660" split="0" ctrl_latitude_lo="0.0" ctrl_longitude_lo="0.0" ctrl_latitude_hi="0.0" ctrl_longitude_hi="0.0"/>
+      <markings/>
+    </object>
+    <object class="WED_AirportNode" id="31" parent_id="27">
+      <children/>
+      <hierarchy name="unnamed entity" locked="0" hidden="0"/>
+      <point latitude="49.365045360" longitude="23.565940440" split="0" ctrl_latitude_lo="0.0" ctrl_longitude_lo="0.0" ctrl_latitude_hi="0.0" ctrl_longitude_hi="0.0"/>
+      <markings/>
+    </object>
+    <object class="WED_Taxiway" id="32" parent_id="16">
+      <children>
+        <child id="33"/>
+      </children>
+      <hierarchy name="Taxiway 1" locked="0" hidden="0"/>
+      <taxiway surface="Asphalt L Worn" roughness="0.25" heading="35.00"/>
+    </object>
+    <object class="WED_AirportChain" id="33" parent_id="32">
+      <children>
+        <child id="34"/>
+        <child id="35"/>
+        <child id="36"/>
+        <child id="37"/>
+        <child id="38"/>
+        <child id="39"/>
+        <child id="40"/>
+        <child id="41"/>
+        <child id="42"/>
+        <child id="43"/>
+        <child id="44"/>
+        <child id="45"/>
+        <child id="46"/>
+        <child id="47"/>
+        <child id="48"/>
+        <child id="49"/>
+        <child id="50"/>
+        <child id="51"/>
+        <child id="52"/>
+        <child id="53"/>
+      </children>
+      <hierarchy name="unnamed entity" locked="0" hidden="0"/>
+      <airport_chain closed="1"/>
+    </object>
+    <object class="WED_ObjPlacement" id="425" parent_id="394">
+      <children/>
+      <hierarchy name="windsock_orange.obj" locked="0" hidden="0"/>
+      <point latitude="49.364728364" longitude="23.568097093" heading="0.0"/>
+      <obj_placement custom_msl="0" msl="0.0" resource="lib/airport/landscape/windsock_orange.obj" show_level="1 Default"/>
+    </object>
+    <object class="WED_AirportNode" id="34" parent_id="33">
+      <children/>
+      <hierarchy name="unnamed entity" locked="0" hidden="0"/>
+      <point latitude="49.364866980" longitude="23.566023100" split="0" ctrl_latitude_lo="0.0" ctrl_longitude_lo="0.0" ctrl_latitude_hi="0.0" ctrl_longitude_hi="0.0"/>
+      <markings/>
+    </object>
+    <object class="WED_AirportNode" id="35" parent_id="33">
+      <children/>
+      <hierarchy name="unnamed entity" locked="0" hidden="0"/>
+      <point latitude="49.364865410" longitude="23.566056770" split="0" ctrl_latitude_lo="0.0" ctrl_longitude_lo="0.0" ctrl_latitude_hi="0.0" ctrl_longitude_hi="0.0"/>
+      <markings/>
+    </object>
+    <object class="WED_ObjPlacement" id="419" parent_id="394">
+      <children/>
+      <hierarchy name="Chocks_3.obj" locked="0" hidden="0"/>
+      <point latitude="49.364006619" longitude="23.567241543" heading="0.0"/>
+      <obj_placement custom_msl="0" msl="0.0" resource="lib/airport/Ramp_Equipment/Chocks_3.obj" show_level="1 Default"/>
+    </object>
+    <object class="WED_AirportNode" id="36" parent_id="33">
+      <children/>
+      <hierarchy name="unnamed entity" locked="0" hidden="0"/>
+      <point latitude="49.364884260" longitude="23.566140950" split="0" ctrl_latitude_lo="0.0" ctrl_longitude_lo="0.0" ctrl_latitude_hi="0.0" ctrl_longitude_hi="0.0"/>
+      <markings/>
+    </object>
+    <object class="WED_AirportNode" id="37" parent_id="33">
+      <children/>
+      <hierarchy name="unnamed entity" locked="0" hidden="0"/>
+      <point latitude="49.364898400" longitude="23.566189050" split="0" ctrl_latitude_lo="0.0" ctrl_longitude_lo="0.0" ctrl_latitude_hi="0.0" ctrl_longitude_hi="0.0"/>
+      <markings/>
+    </object>
+    <object class="WED_AirportNode" id="38" parent_id="33">
+      <children/>
+      <hierarchy name="unnamed entity" locked="0" hidden="0"/>
+      <point latitude="49.364904680" longitude="23.566249180" split="0" ctrl_latitude_lo="0.0" ctrl_longitude_lo="0.0" ctrl_latitude_hi="0.0" ctrl_longitude_hi="0.0"/>
+      <markings/>
+    </object>
+    <object class="WED_AirportNode" id="39" parent_id="33">
+      <children/>
+      <hierarchy name="unnamed entity" locked="0" hidden="0"/>
+      <point latitude="49.364898400" longitude="23.566297280" split="0" ctrl_latitude_lo="0.0" ctrl_longitude_lo="0.0" ctrl_latitude_hi="0.0" ctrl_longitude_hi="0.0"/>
+      <markings/>
+    </object>
+    <object class="WED_FacadeNode" id="439" parent_id="436">
+      <children/>
+      <hierarchy name="Point 0/2" locked="0" hidden="0"/>
+      <point latitude="49.364219676" longitude="23.569362779" split="0" ctrl_latitude_lo="0.0" ctrl_longitude_lo="0.0" ctrl_latitude_hi="0.0" ctrl_longitude_hi="0.0"/>
+      <facade_node wall_type="Wall 1"/>
+    </object>
+    <object class="WED_AirportNode" id="40" parent_id="33">
+      <children/>
+      <hierarchy name="unnamed entity" locked="0" hidden="0"/>
+      <point latitude="49.364870120" longitude="23.566393490" split="0" ctrl_latitude_lo="0.0" ctrl_longitude_lo="0.0" ctrl_latitude_hi="0.0" ctrl_longitude_hi="0.0"/>
+      <markings/>
+    </object>
+    <object class="WED_AirportNode" id="41" parent_id="33">
+      <children/>
+      <hierarchy name="unnamed entity" locked="0" hidden="0"/>
+      <point latitude="49.364472720" longitude="23.567242490" split="0" ctrl_latitude_lo="0.0" ctrl_longitude_lo="0.0" ctrl_latitude_hi="0.0" ctrl_longitude_hi="0.0"/>
+      <markings/>
+    </object>
+    <object class="WED_AirportNode" id="42" parent_id="33">
+      <children/>
+      <hierarchy name="unnamed entity" locked="0" hidden="0"/>
+      <point latitude="49.364430300" longitude="23.567252120" split="0" ctrl_latitude_lo="0.0" ctrl_longitude_lo="0.0" ctrl_latitude_hi="0.0" ctrl_longitude_hi="0.0"/>
+      <markings/>
+    </object>
+    <object class="WED_AirportNode" id="43" parent_id="33">
+      <children/>
+      <hierarchy name="unnamed entity" locked="0" hidden="0"/>
+      <point latitude="49.364384750" longitude="23.567256930" split="0" ctrl_latitude_lo="0.0" ctrl_longitude_lo="0.0" ctrl_latitude_hi="0.0" ctrl_longitude_hi="0.0"/>
+      <markings/>
+    </object>
+    <object class="WED_AirportNode" id="44" parent_id="33">
+      <children/>
+      <hierarchy name="unnamed entity" locked="0" hidden="0"/>
+      <point latitude="49.364331350" longitude="23.567230470" split="0" ctrl_latitude_lo="0.0" ctrl_longitude_lo="0.0" ctrl_latitude_hi="0.0" ctrl_longitude_hi="0.0"/>
+      <markings/>
+    </object>
+    <object class="WED_AirportNode" id="45" parent_id="33">
+      <children/>
+      <hierarchy name="unnamed entity" locked="0" hidden="0"/>
+      <point latitude="49.363984200" longitude="23.566857680" split="0" ctrl_latitude_lo="0.0" ctrl_longitude_lo="0.0" ctrl_latitude_hi="0.0" ctrl_longitude_hi="0.0"/>
+      <markings/>
+    </object>
+    <object class="WED_FacadeNode" id="437" parent_id="436">
+      <children/>
+      <hierarchy name="Point 0/0" locked="0" hidden="0"/>
+      <point latitude="49.367300319" longitude="23.569490176" split="0" ctrl_latitude_lo="0.0" ctrl_longitude_lo="0.0" ctrl_latitude_hi="0.0" ctrl_longitude_hi="0.0"/>
+      <facade_node wall_type="Wall 1"/>
+    </object>
+    <object class="WED_AirportNode" id="46" parent_id="33">
+      <children/>
+      <hierarchy name="unnamed entity" locked="0" hidden="0"/>
+      <point latitude="49.363806700" longitude="23.567266540" split="0" ctrl_latitude_lo="0.0" ctrl_longitude_lo="0.0" ctrl_latitude_hi="0.0" ctrl_longitude_hi="0.0"/>
+      <markings/>
+    </object>
+    <object class="WED_AirportNode" id="47" parent_id="33">
+      <children/>
+      <hierarchy name="unnamed entity" locked="0" hidden="0"/>
+      <point latitude="49.364334480" longitude="23.567819720" split="0" ctrl_latitude_lo="0.0" ctrl_longitude_lo="0.0" ctrl_latitude_hi="0.0" ctrl_longitude_hi="0.0"/>
+      <markings/>
+    </object>
+    <object class="WED_AirportNode" id="48" parent_id="33">
+      <children/>
+      <hierarchy name="unnamed entity" locked="0" hidden="0"/>
+      <point latitude="49.364486850" longitude="23.567487830" split="0" ctrl_latitude_lo="0.0" ctrl_longitude_lo="0.0" ctrl_latitude_hi="0.0" ctrl_longitude_hi="0.0"/>
+      <markings/>
+    </object>
+    <object class="WED_ObjPlacement" id="447" parent_id="388">
+      <children/>
+      <hierarchy name="single_6.obj" locked="0" hidden="0"/>
+      <point latitude="49.361839197" longitude="23.561605956" heading="203.52"/>
+      <obj_placement custom_msl="0" msl="0.0" resource="lib/airport/ground/terrain_FX/lawn_tracks/single_6.obj" show_level="1 Default"/>
+    </object>
+    <object class="WED_AirportNode" id="49" parent_id="33">
+      <children/>
+      <hierarchy name="unnamed entity" locked="0" hidden="0"/>
+      <point latitude="49.364964370" longitude="23.566422370" split="0" ctrl_latitude_lo="0.0" ctrl_longitude_lo="0.0" ctrl_latitude_hi="0.0" ctrl_longitude_hi="0.0"/>
+      <markings/>
+    </object>
+    <object class="WED_AirportNode" id="50" parent_id="33">
+      <children/>
+      <hierarchy name="unnamed entity" locked="0" hidden="0"/>
+      <point latitude="49.364984790" longitude="23.566391100" split="0" ctrl_latitude_lo="0.0" ctrl_longitude_lo="0.0" ctrl_latitude_hi="0.0" ctrl_longitude_hi="0.0"/>
+      <markings/>
+    </object>
+    <object class="WED_FacadeNode" id="441" parent_id="436">
+      <children/>
+      <hierarchy name="Point 0/4" locked="0" hidden="0"/>
+      <point latitude="49.362325120" longitude="23.568362855" split="0" ctrl_latitude_lo="0.0" ctrl_longitude_lo="0.0" ctrl_latitude_hi="0.0" ctrl_longitude_hi="0.0"/>
+      <facade_node wall_type="Wall 1"/>
+    </object>
+    <object class="WED_AirportNode" id="51" parent_id="33">
+      <children/>
+      <hierarchy name="unnamed entity" locked="0" hidden="0"/>
+      <point latitude="49.365005210" longitude="23.566367050" split="0" ctrl_latitude_lo="0.0" ctrl_longitude_lo="0.0" ctrl_latitude_hi="0.0" ctrl_longitude_hi="0.0"/>
+      <markings/>
+    </object>
+    <object class="WED_FacadePlacement" id="435" parent_id="428">
+      <children>
+        <child id="436"/>
+      </children>
+      <hierarchy name="fence_Mesh_03.fac" locked="0" hidden="0"/>
+      <facade_placement height="10" resource="lib/constructions/fencing/fence_Mesh_03.fac" pick_walls="1" show_level="1 Default"/>
+    </object>
+    <object class="WED_AirportNode" id="52" parent_id="33">
+      <children/>
+      <hierarchy name="unnamed entity" locked="0" hidden="0"/>
+      <point latitude="49.365061760" longitude="23.566350210" split="0" ctrl_latitude_lo="0.0" ctrl_longitude_lo="0.0" ctrl_latitude_hi="0.0" ctrl_longitude_hi="0.0"/>
+      <markings/>
+    </object>
+    <object class="WED_AirportNode" id="53" parent_id="33">
+      <children/>
+      <hierarchy name="unnamed entity" locked="0" hidden="0"/>
+      <point latitude="49.365178000" longitude="23.566359830" split="0" ctrl_latitude_lo="0.0" ctrl_longitude_lo="0.0" ctrl_latitude_hi="0.0" ctrl_longitude_hi="0.0"/>
+      <markings/>
+    </object>
+    <object class="WED_ObjPlacement" id="445" parent_id="388">
+      <children/>
+      <hierarchy name="single_6.obj" locked="0" hidden="0"/>
+      <point latitude="49.361879968" longitude="23.561514938" heading="203.52"/>
+      <obj_placement custom_msl="0" msl="0.0" resource="lib/airport/ground/terrain_FX/lawn_tracks/single_6.obj" show_level="1 Default"/>
+    </object>
+    <object class="WED_Taxiway" id="54" parent_id="16">
+      <children>
+        <child id="55"/>
+      </children>
+      <hierarchy name="Taxiway 1" locked="0" hidden="0"/>
+      <taxiway surface="Asphalt L Worn" roughness="0.25" heading="32.00"/>
+    </object>
+    <object class="WED_AirportChain" id="55" parent_id="54">
+      <children>
+        <child id="56"/>
+        <child id="57"/>
+        <child id="58"/>
+        <child id="59"/>
+        <child id="60"/>
+        <child id="61"/>
+        <child id="62"/>
+        <child id="63"/>
+      </children>
+      <hierarchy name="unnamed entity" locked="0" hidden="0"/>
+      <airport_chain closed="1"/>
+    </object>
+    <object class="WED_SimpleBoundaryNode" id="391" parent_id="389">
+      <children/>
+      <hierarchy name="Point 0/1" locked="0" hidden="0"/>
+      <point latitude="49.371748273" longitude="23.571602929"/>
+    </object>
+    <object class="WED_AirportNode" id="56" parent_id="55">
+      <children/>
+      <hierarchy name="unnamed entity" locked="0" hidden="0"/>
+      <point latitude="49.363944330" longitude="23.566973830" split="0" ctrl_latitude_lo="0.0" ctrl_longitude_lo="0.0" ctrl_latitude_hi="0.0" ctrl_longitude_hi="0.0"/>
+      <markings/>
+    </object>
+    <object class="WED_AirportNode" id="57" parent_id="55">
+      <children/>
+      <hierarchy name="unnamed entity" locked="0" hidden="0"/>
+      <point latitude="49.363906700" longitude="23.566999890" split="0" ctrl_latitude_lo="0.000005720" ctrl_longitude_lo="-0.000004210" ctrl_latitude_hi="-0.000005720" ctrl_longitude_hi="0.000004210"/>
+      <markings/>
+    </object>
+    <object class="WED_SimpleBoundaryNode" id="385" parent_id="379">
+      <children/>
+      <hierarchy name="Point 0/5" locked="0" hidden="0"/>
+      <point latitude="49.368767124" longitude="23.570546345"/>
+    </object>
+    <object class="WED_AirportNode" id="58" parent_id="55">
+      <children/>
+      <hierarchy name="unnamed entity" locked="0" hidden="0"/>
+      <point latitude="49.363887380" longitude="23.567000160" split="0" ctrl_latitude_lo="0.0" ctrl_longitude_lo="0.0" ctrl_latitude_hi="0.0" ctrl_longitude_hi="0.0"/>
+      <markings/>
+    </object>
+    <object class="WED_AirportNode" id="59" parent_id="55">
+      <children/>
+      <hierarchy name="unnamed entity" locked="0" hidden="0"/>
+      <point latitude="49.362327490" longitude="23.565521600" split="0" ctrl_latitude_lo="0.0" ctrl_longitude_lo="0.0" ctrl_latitude_hi="0.0" ctrl_longitude_hi="0.0"/>
+      <markings/>
+    </object>
+    <object class="WED_ObjPlacement" id="443" parent_id="388">
+      <children/>
+      <hierarchy name="single_6.obj" locked="0" hidden="0"/>
+      <point latitude="49.361961508" longitude="23.561332902" heading="225.52"/>
+      <obj_placement custom_msl="0" msl="0.0" resource="lib/airport/ground/terrain_FX/lawn_tracks/single_6.obj" show_level="1 Default"/>
+    </object>
+    <object class="WED_AirportNode" id="60" parent_id="55">
+      <children/>
+      <hierarchy name="unnamed entity" locked="0" hidden="0"/>
+      <point latitude="49.362278290" longitude="23.565584400" split="0" ctrl_latitude_lo="0.0" ctrl_longitude_lo="0.0" ctrl_latitude_hi="0.0" ctrl_longitude_hi="0.0"/>
+      <markings/>
+    </object>
+    <object class="WED_AirportNode" id="61" parent_id="55">
+      <children/>
+      <hierarchy name="unnamed entity" locked="0" hidden="0"/>
+      <point latitude="49.363864180" longitude="23.567063340" split="0" ctrl_latitude_lo="0.0" ctrl_longitude_lo="0.0" ctrl_latitude_hi="0.0" ctrl_longitude_hi="0.0"/>
+      <markings/>
+    </object>
+    <object class="WED_Ring" id="389" parent_id="387">
+      <children>
+        <child id="390"/>
+        <child id="391"/>
+        <child id="392"/>
+        <child id="393"/>
+      </children>
+      <hierarchy name="Ring" locked="0" hidden="0"/>
+    </object>
+    <object class="WED_AirportNode" id="62" parent_id="55">
+      <children/>
+      <hierarchy name="unnamed entity" locked="0" hidden="0"/>
+      <point latitude="49.363870770" longitude="23.567088200" split="0" ctrl_latitude_lo="-0.000002630" ctrl_longitude_lo="-0.000021780" ctrl_latitude_hi="0.000002630" ctrl_longitude_hi="0.000021780"/>
+      <markings/>
+    </object>
+    <object class="WED_AirportNode" id="63" parent_id="55">
+      <children/>
+      <hierarchy name="unnamed entity" locked="0" hidden="0"/>
+      <point latitude="49.363868030" longitude="23.567145550" split="0" ctrl_latitude_lo="0.0" ctrl_longitude_lo="0.0" ctrl_latitude_hi="0.0" ctrl_longitude_hi="0.0"/>
+      <markings/>
+    </object>
+    <object class="WED_ObjPlacement" id="463" parent_id="388">
+      <children/>
+      <hierarchy name="single_6.obj" locked="0" hidden="0"/>
+      <point latitude="49.363828528" longitude="23.564913872" heading="43.52"/>
+      <obj_placement custom_msl="0" msl="0.0" resource="lib/airport/ground/terrain_FX/lawn_tracks/single_6.obj" show_level="1 Default"/>
+    </object>
+    <object class="WED_Taxiway" id="64" parent_id="16">
+      <children>
+        <child id="65"/>
+      </children>
+      <hierarchy name="Taxiway 1" locked="0" hidden="0"/>
+      <taxiway surface="Grass" roughness="0.0" heading="0.0"/>
+    </object>
+    <object class="WED_AirportChain" id="65" parent_id="64">
+      <children>
+        <child id="66"/>
+        <child id="67"/>
+        <child id="68"/>
+        <child id="69"/>
+        <child id="70"/>
+        <child id="71"/>
+        <child id="72"/>
+        <child id="73"/>
+        <child id="74"/>
+        <child id="75"/>
+        <child id="76"/>
+        <child id="77"/>
+        <child id="78"/>
+        <child id="79"/>
+        <child id="80"/>
+        <child id="81"/>
+        <child id="82"/>
+        <child id="83"/>
+        <child id="84"/>
+      </children>
+      <hierarchy name="unnamed entity" locked="0" hidden="0"/>
+      <airport_chain closed="1"/>
+    </object>
+    <object class="WED_ObjPlacement" id="457" parent_id="388">
+      <children/>
+      <hierarchy name="single_6.obj" locked="0" hidden="0"/>
+      <point latitude="49.371219293" longitude="23.572519094" heading="37.52"/>
+      <obj_placement custom_msl="0" msl="0.0" resource="lib/airport/ground/terrain_FX/lawn_tracks/single_6.obj" show_level="1 Default"/>
+    </object>
+    <object class="WED_AirportNode" id="66" parent_id="65">
+      <children/>
+      <hierarchy name="unnamed entity" locked="0" hidden="0"/>
+      <point latitude="49.362324830" longitude="23.565530160" split="0" ctrl_latitude_lo="0.0" ctrl_longitude_lo="0.0" ctrl_latitude_hi="0.0" ctrl_longitude_hi="0.0"/>
+      <markings/>
+    </object>
+    <object class="WED_AirportNode" id="67" parent_id="65">
+      <children/>
+      <hierarchy name="unnamed entity" locked="0" hidden="0"/>
+      <point latitude="49.362373130" longitude="23.565590650" split="0" ctrl_latitude_lo="0.0" ctrl_longitude_lo="0.0" ctrl_latitude_hi="0.0" ctrl_longitude_hi="0.0"/>
+      <markings/>
+    </object>
+    <object class="WED_ObjPlacement" id="451" parent_id="388">
+      <children/>
+      <hierarchy name="single_6.obj" locked="0" hidden="0"/>
+      <point latitude="49.361696501" longitude="23.561924519" heading="227.52"/>
+      <obj_placement custom_msl="0" msl="0.0" resource="lib/airport/ground/terrain_FX/lawn_tracks/single_6.obj" show_level="1 Default"/>
+    </object>
+    <object class="WED_AirportNode" id="68" parent_id="65">
+      <children/>
+      <hierarchy name="unnamed entity" locked="0" hidden="0"/>
+      <point latitude="49.362424490" longitude="23.565597370" split="0" ctrl_latitude_lo="0.0" ctrl_longitude_lo="0.0" ctrl_latitude_hi="0.0" ctrl_longitude_hi="0.0"/>
+      <markings/>
+    </object>
+    <object class="WED_AirportNode" id="69" parent_id="65">
+      <children/>
+      <hierarchy name="unnamed entity" locked="0" hidden="0"/>
+      <point latitude="49.362779020" longitude="23.565689520" split="0" ctrl_latitude_lo="0.0" ctrl_longitude_lo="0.0" ctrl_latitude_hi="0.0" ctrl_longitude_hi="0.0"/>
+      <markings/>
+    </object>
+    <object class="WED_ObjPlacement" id="461" parent_id="388">
+      <children/>
+      <hierarchy name="single_6.obj" locked="0" hidden="0"/>
+      <point latitude="49.371153041" longitude="23.572666999" heading="19.52"/>
+      <obj_placement custom_msl="0" msl="0.0" resource="lib/airport/ground/terrain_FX/lawn_tracks/single_6.obj" show_level="1 Default"/>
+    </object>
+    <object class="WED_AirportNode" id="70" parent_id="65">
+      <children/>
+      <hierarchy name="unnamed entity" locked="0" hidden="0"/>
+      <point latitude="49.362875150" longitude="23.565900260" split="0" ctrl_latitude_lo="0.0" ctrl_longitude_lo="0.0" ctrl_latitude_hi="0.0" ctrl_longitude_hi="0.0"/>
+      <markings/>
+    </object>
+    <object class="WED_AirportNode" id="71" parent_id="65">
+      <children/>
+      <hierarchy name="unnamed entity" locked="0" hidden="0"/>
+      <point latitude="49.362915570" longitude="23.565975530" split="0" ctrl_latitude_lo="0.0" ctrl_longitude_lo="0.0" ctrl_latitude_hi="0.0" ctrl_longitude_hi="0.0"/>
+      <markings/>
+    </object>
+    <object class="WED_ObjPlacement" id="471" parent_id="388">
+      <children/>
+      <hierarchy name="single_6.obj" locked="0" hidden="0"/>
+      <point latitude="49.363821553" longitude="23.565124387" heading="28.52"/>
+      <obj_placement custom_msl="0" msl="0.0" resource="lib/airport/ground/terrain_FX/lawn_tracks/single_6.obj" show_level="1 Default"/>
+    </object>
+    <object class="WED_AirportNode" id="72" parent_id="65">
+      <children/>
+      <hierarchy name="unnamed entity" locked="0" hidden="0"/>
+      <point latitude="49.363046660" longitude="23.566099300" split="0" ctrl_latitude_lo="0.0" ctrl_longitude_lo="0.0" ctrl_latitude_hi="0.0" ctrl_longitude_hi="0.0"/>
+      <markings/>
+    </object>
+    <object class="WED_AirportNode" id="73" parent_id="65">
+      <children/>
+      <hierarchy name="unnamed entity" locked="0" hidden="0"/>
+      <point latitude="49.363107830" longitude="23.565913640" split="0" ctrl_latitude_lo="0.0" ctrl_longitude_lo="0.0" ctrl_latitude_hi="0.0" ctrl_longitude_hi="0.0"/>
+      <markings/>
+    </object>
+    <object class="WED_ObjPlacement" id="465" parent_id="388">
+      <children/>
+      <hierarchy name="single_6.obj" locked="0" hidden="0"/>
+      <point latitude="49.371063910" longitude="23.572807497" heading="24.52"/>
+      <obj_placement custom_msl="0" msl="0.0" resource="lib/airport/ground/terrain_FX/lawn_tracks/single_6.obj" show_level="1 Default"/>
+    </object>
+    <object class="WED_AirportNode" id="74" parent_id="65">
+      <children/>
+      <hierarchy name="unnamed entity" locked="0" hidden="0"/>
+      <point latitude="49.363023720" longitude="23.565865140" split="0" ctrl_latitude_lo="0.0" ctrl_longitude_lo="0.0" ctrl_latitude_hi="0.0" ctrl_longitude_hi="0.0"/>
+      <markings/>
+    </object>
+    <object class="WED_AirportNode" id="75" parent_id="65">
+      <children/>
+      <hierarchy name="unnamed entity" locked="0" hidden="0"/>
+      <point latitude="49.363004050" longitude="23.565905280" split="0" ctrl_latitude_lo="0.0" ctrl_longitude_lo="0.0" ctrl_latitude_hi="0.0" ctrl_longitude_hi="0.0"/>
+      <markings/>
+    </object>
+    <object class="WED_ObjPlacement" id="459" parent_id="388">
+      <children/>
+      <hierarchy name="single_6.obj" locked="0" hidden="0"/>
+      <point latitude="49.363874394" longitude="23.564811477" heading="37.52"/>
+      <obj_placement custom_msl="0" msl="0.0" resource="lib/airport/ground/terrain_FX/lawn_tracks/single_6.obj" show_level="1 Default"/>
+    </object>
+    <object class="WED_AirportNode" id="76" parent_id="65">
+      <children/>
+      <hierarchy name="unnamed entity" locked="0" hidden="0"/>
+      <point latitude="49.362935230" longitude="23.565861790" split="0" ctrl_latitude_lo="0.0" ctrl_longitude_lo="0.0" ctrl_latitude_hi="0.0" ctrl_longitude_hi="0.0"/>
+      <markings/>
+    </object>
+    <object class="WED_AirportNode" id="77" parent_id="65">
+      <children/>
+      <hierarchy name="unnamed entity" locked="0" hidden="0"/>
+      <point latitude="49.362890440" longitude="23.565741370" split="0" ctrl_latitude_lo="0.0" ctrl_longitude_lo="0.0" ctrl_latitude_hi="0.0" ctrl_longitude_hi="0.0"/>
+      <markings/>
+    </object>
+    <object class="WED_ObjPlacement" id="469" parent_id="388">
+      <children/>
+      <hierarchy name="single_4.obj" locked="0" hidden="0"/>
+      <point latitude="49.365082022" longitude="23.566472492" heading="229.52"/>
+      <obj_placement custom_msl="0" msl="0.0" resource="lib/airport/ground/terrain_FX/lawn_tracks/single_4.obj" show_level="1 Default"/>
+    </object>
+    <object class="WED_AirportNode" id="78" parent_id="65">
+      <children/>
+      <hierarchy name="unnamed entity" locked="0" hidden="0"/>
+      <point latitude="49.362900280" longitude="23.565702900" split="0" ctrl_latitude_lo="0.0" ctrl_longitude_lo="0.0" ctrl_latitude_hi="0.0" ctrl_longitude_hi="0.0"/>
+      <markings/>
+    </object>
+    <object class="WED_AirportNode" id="79" parent_id="65">
+      <children/>
+      <hierarchy name="unnamed entity" locked="0" hidden="0"/>
+      <point latitude="49.362912290" longitude="23.565666100" split="0" ctrl_latitude_lo="0.0" ctrl_longitude_lo="0.0" ctrl_latitude_hi="0.0" ctrl_longitude_hi="0.0"/>
+      <markings/>
+    </object>
+    <object class="WED_ObjPlacement" id="479" parent_id="388">
+      <children/>
+      <hierarchy name="single_6.obj" locked="0" hidden="0"/>
+      <point latitude="49.364696759" longitude="23.566484568" heading="38.52"/>
+      <obj_placement custom_msl="0" msl="0.0" resource="lib/airport/ground/terrain_FX/lawn_tracks/single_6.obj" show_level="1 Default"/>
+    </object>
+    <object class="WED_AirportNode" id="80" parent_id="65">
+      <children/>
+      <hierarchy name="unnamed entity" locked="0" hidden="0"/>
+      <point latitude="49.362952710" longitude="23.565401840" split="0" ctrl_latitude_lo="0.0" ctrl_longitude_lo="0.0" ctrl_latitude_hi="0.0" ctrl_longitude_hi="0.0"/>
+      <markings/>
+    </object>
+    <object class="WED_AirportNode" id="81" parent_id="65">
+      <children/>
+      <hierarchy name="unnamed entity" locked="0" hidden="0"/>
+      <point latitude="49.362869690" longitude="23.565375080" split="0" ctrl_latitude_lo="0.0" ctrl_longitude_lo="0.0" ctrl_latitude_hi="0.0" ctrl_longitude_hi="0.0"/>
+      <markings/>
+    </object>
+    <object class="WED_ObjPlacement" id="473" parent_id="388">
+      <children/>
+      <hierarchy name="single_6.obj" locked="0" hidden="0"/>
+      <point latitude="49.371020538" longitude="23.572962807" heading="32.52"/>
+      <obj_placement custom_msl="0" msl="0.0" resource="lib/airport/ground/terrain_FX/lawn_tracks/single_6.obj" show_level="1 Default"/>
+    </object>
+    <object class="WED_AirportNode" id="82" parent_id="65">
+      <children/>
+      <hierarchy name="unnamed entity" locked="0" hidden="0"/>
+      <point latitude="49.362842380" longitude="23.565528950" split="0" ctrl_latitude_lo="0.0" ctrl_longitude_lo="0.0" ctrl_latitude_hi="0.0" ctrl_longitude_hi="0.0"/>
+      <markings/>
+    </object>
+    <object class="WED_AirportNode" id="83" parent_id="65">
+      <children/>
+      <hierarchy name="unnamed entity" locked="0" hidden="0"/>
+      <point latitude="49.362426180" longitude="23.565436970" split="0" ctrl_latitude_lo="0.0" ctrl_longitude_lo="0.0" ctrl_latitude_hi="0.0" ctrl_longitude_hi="0.0"/>
+      <markings/>
+    </object>
+    <object class="WED_ObjPlacement" id="467" parent_id="388">
+      <children/>
+      <hierarchy name="single_6.obj" locked="0" hidden="0"/>
+      <point latitude="49.368647538" longitude="23.570238494" heading="209.52"/>
+      <obj_placement custom_msl="0" msl="0.0" resource="lib/airport/ground/terrain_FX/lawn_tracks/single_6.obj" show_level="1 Default"/>
+    </object>
+    <object class="WED_AirportNode" id="84" parent_id="65">
+      <children/>
+      <hierarchy name="unnamed entity" locked="0" hidden="0"/>
+      <point latitude="49.362393400" longitude="23.565423590" split="0" ctrl_latitude_lo="0.0" ctrl_longitude_lo="0.0" ctrl_latitude_hi="0.0" ctrl_longitude_hi="0.0"/>
+      <markings/>
+    </object>
+    <object class="WED_Taxiway" id="85" parent_id="16">
+      <children>
+        <child id="86"/>
+      </children>
+      <hierarchy name="New Taxiway 20" locked="0" hidden="0"/>
+      <taxiway surface="Asphalt L Worn" roughness="0.0" heading="34.50"/>
+    </object>
+    <object class="WED_ObjPlacement" id="477" parent_id="388">
+      <children/>
+      <hierarchy name="single_4.obj" locked="0" hidden="0"/>
+      <point latitude="49.370959852" longitude="23.573049550" heading="49.52"/>
+      <obj_placement custom_msl="0" msl="0.0" resource="lib/airport/ground/terrain_FX/lawn_tracks/single_4.obj" show_level="1 Default"/>
+    </object>
+    <object class="WED_AirportChain" id="86" parent_id="85">
+      <children>
+        <child id="87"/>
+        <child id="88"/>
+        <child id="89"/>
+      </children>
+      <hierarchy name="unnamed entity" locked="0" hidden="0"/>
+      <airport_chain closed="1"/>
+    </object>
+    <object class="WED_AirportNode" id="87" parent_id="86">
+      <children/>
+      <hierarchy name="unnamed entity" locked="0" hidden="0"/>
+      <point latitude="49.370327090" longitude="23.571772170" split="0" ctrl_latitude_lo="0.0" ctrl_longitude_lo="0.0" ctrl_latitude_hi="0.0" ctrl_longitude_hi="0.0"/>
+      <markings/>
+    </object>
+    <object class="WED_AirportNode" id="88" parent_id="86">
+      <children/>
+      <hierarchy name="unnamed entity" locked="0" hidden="0"/>
+      <point latitude="49.370377340" longitude="23.572016160" split="0" ctrl_latitude_lo="-0.000094350" ctrl_longitude_lo="-0.000108640" ctrl_latitude_hi="0.000094350" ctrl_longitude_hi="0.000108640"/>
+      <markings/>
+    </object>
+    <object class="WED_AirportNode" id="89" parent_id="86">
+      <children/>
+      <hierarchy name="unnamed entity" locked="0" hidden="0"/>
+      <point latitude="49.370559700" longitude="23.572013420" split="0" ctrl_latitude_lo="0.0" ctrl_longitude_lo="0.0" ctrl_latitude_hi="0.0" ctrl_longitude_hi="0.0"/>
+      <markings/>
+    </object>
+    <object class="WED_Taxiway" id="90" parent_id="16">
+      <children>
+        <child id="91"/>
+      </children>
+      <hierarchy name="New Taxiway 20" locked="0" hidden="0"/>
+      <taxiway surface="Asphalt L Worn" roughness="0.0" heading="34.50"/>
+    </object>
+    <object class="WED_AirportChain" id="91" parent_id="90">
+      <children>
+        <child id="92"/>
+        <child id="93"/>
+        <child id="94"/>
+      </children>
+      <hierarchy name="unnamed entity" locked="0" hidden="0"/>
+      <airport_chain closed="1"/>
+    </object>
+    <object class="WED_ObjPlacement" id="475" parent_id="388">
+      <children/>
+      <hierarchy name="single_6.obj" locked="0" hidden="0"/>
+      <point latitude="49.364797746" longitude="23.566356592" heading="25.52"/>
+      <obj_placement custom_msl="0" msl="0.0" resource="lib/airport/ground/terrain_FX/lawn_tracks/single_6.obj" show_level="1 Default"/>
+    </object>
+    <object class="WED_AirportNode" id="92" parent_id="91">
+      <children/>
+      <hierarchy name="unnamed entity" locked="0" hidden="0"/>
+      <point latitude="49.368494570" longitude="23.569822220" split="0" ctrl_latitude_lo="0.0" ctrl_longitude_lo="0.0" ctrl_latitude_hi="0.0" ctrl_longitude_hi="0.0"/>
+      <markings/>
+    </object>
+    <object class="WED_AirportNode" id="93" parent_id="91">
+      <children/>
+      <hierarchy name="unnamed entity" locked="0" hidden="0"/>
+      <point latitude="49.368554960" longitude="23.570088850" split="0" ctrl_latitude_lo="-0.000102880" ctrl_longitude_lo="-0.000109290" ctrl_latitude_hi="0.000102880" ctrl_longitude_hi="0.000109290"/>
+      <markings/>
+    </object>
+    <object class="WED_AirportNode" id="94" parent_id="91">
+      <children/>
+      <hierarchy name="unnamed entity" locked="0" hidden="0"/>
+      <point latitude="49.368750400" longitude="23.570091110" split="0" ctrl_latitude_lo="0.0" ctrl_longitude_lo="0.0" ctrl_latitude_hi="0.0" ctrl_longitude_hi="0.0"/>
+      <markings/>
+    </object>
+    <object class="WED_Taxiway" id="95" parent_id="16">
+      <children>
+        <child id="96"/>
+      </children>
+      <hierarchy name="New Taxiway 20" locked="0" hidden="0"/>
+      <taxiway surface="Asphalt L Worn" roughness="0.0" heading="34.50"/>
+    </object>
+    <object class="WED_ObjPlacement" id="495" parent_id="394">
+      <children/>
+      <hierarchy name="drohobych_store_rustroof.obj" locked="0" hidden="0"/>
+      <point latitude="49.361747412" longitude="23.566190940" heading="45.53"/>
+      <obj_placement custom_msl="0" msl="0.0" resource="objects/drohobych_store_rustroof.obj" show_level="1 Default"/>
+    </object>
+    <object class="WED_AirportChain" id="96" parent_id="95">
+      <children>
+        <child id="97"/>
+        <child id="98"/>
+        <child id="99"/>
+      </children>
+      <hierarchy name="unnamed entity" locked="0" hidden="0"/>
+      <airport_chain closed="1"/>
+    </object>
+    <object class="WED_AirportNode" id="97" parent_id="96">
+      <children/>
+      <hierarchy name="unnamed entity" locked="0" hidden="0"/>
+      <point latitude="49.363899170" longitude="23.565037080" split="0" ctrl_latitude_lo="0.0" ctrl_longitude_lo="0.0" ctrl_latitude_hi="0.0" ctrl_longitude_hi="0.0"/>
+      <markings/>
+    </object>
+    <object class="WED_ObjPlacement" id="489" parent_id="388">
+      <children/>
+      <hierarchy name="single_6.obj" locked="0" hidden="0"/>
+      <point latitude="49.370716638" longitude="23.573446305" heading="19.52"/>
+      <obj_placement custom_msl="0" msl="0.0" resource="lib/airport/ground/terrain_FX/lawn_tracks/single_6.obj" show_level="1 Default"/>
+    </object>
+    <object class="WED_AirportNode" id="98" parent_id="96">
+      <children/>
+      <hierarchy name="unnamed entity" locked="0" hidden="0"/>
+      <point latitude="49.363963180" longitude="23.565294210" split="0" ctrl_latitude_lo="-0.000095640" ctrl_longitude_lo="-0.000104010" ctrl_latitude_hi="0.000095640" ctrl_longitude_hi="0.000104010"/>
+      <markings/>
+    </object>
+    <object class="WED_AirportNode" id="99" parent_id="96">
+      <children/>
+      <hierarchy name="unnamed entity" locked="0" hidden="0"/>
+      <point latitude="49.364155000" longitude="23.565305940" split="0" ctrl_latitude_lo="0.0" ctrl_longitude_lo="0.0" ctrl_latitude_hi="0.0" ctrl_longitude_hi="0.0"/>
+      <markings/>
+    </object>
+    <object class="WED_ObjPlacement" id="483" parent_id="388">
+      <children/>
+      <hierarchy name="single_6.obj" locked="0" hidden="0"/>
+      <point latitude="49.364650893" longitude="23.566586964" heading="45.52"/>
+      <obj_placement custom_msl="0" msl="0.0" resource="lib/airport/ground/terrain_FX/lawn_tracks/single_6.obj" show_level="1 Default"/>
+    </object>
+    <object class="WED_AirportBoundary" id="100" parent_id="17">
+      <children>
+        <child id="101"/>
+      </children>
+      <hierarchy name="Airport Boundary 5" locked="0" hidden="0"/>
+    </object>
+    <object class="WED_AirportChain" id="101" parent_id="100">
+      <children>
+        <child id="102"/>
+        <child id="103"/>
+        <child id="104"/>
+        <child id="105"/>
+        <child id="106"/>
+        <child id="107"/>
+        <child id="108"/>
+        <child id="109"/>
+        <child id="110"/>
+        <child id="111"/>
+        <child id="112"/>
+        <child id="113"/>
+      </children>
+      <hierarchy name="unnamed entity" locked="0" hidden="0"/>
+      <airport_chain closed="1"/>
+    </object>
+    <object class="WED_AirportNode" id="102" parent_id="101">
+      <children/>
+      <hierarchy name="unnamed entity" locked="0" hidden="0"/>
+      <point latitude="49.362788630" longitude="23.559385220" split="0" ctrl_latitude_lo="0.0" ctrl_longitude_lo="0.0" ctrl_latitude_hi="0.0" ctrl_longitude_hi="0.0"/>
+      <markings/>
+    </object>
+    <object class="WED_ObjPlacement" id="493" parent_id="394">
+      <children/>
+      <hierarchy name="met_plot_22x19.obj" locked="0" hidden="0"/>
+      <point latitude="49.362275000" longitude="23.566709000" heading="7.60"/>
+      <obj_placement custom_msl="0" msl="0.0" resource="ua_af/meteo/met_plot_22x19.obj" show_level="1 Default"/>
+    </object>
+    <object class="WED_AirportNode" id="103" parent_id="101">
+      <children/>
+      <hierarchy name="unnamed entity" locked="0" hidden="0"/>
+      <point latitude="49.360146820" longitude="23.565451520" split="0" ctrl_latitude_lo="0.0" ctrl_longitude_lo="0.0" ctrl_latitude_hi="0.0" ctrl_longitude_hi="0.0"/>
+      <markings/>
+    </object>
+    <object class="WED_AirportNode" id="104" parent_id="101">
+      <children/>
+      <hierarchy name="unnamed entity" locked="0" hidden="0"/>
+      <point latitude="49.364018080" longitude="23.570768570" split="0" ctrl_latitude_lo="0.0" ctrl_longitude_lo="0.0" ctrl_latitude_hi="0.0" ctrl_longitude_hi="0.0"/>
+      <markings/>
+    </object>
+    <object class="WED_AirportNode" id="105" parent_id="101">
+      <children/>
+      <hierarchy name="unnamed entity" locked="0" hidden="0"/>
+      <point latitude="49.366125290" longitude="23.576331350" split="0" ctrl_latitude_lo="0.0" ctrl_longitude_lo="0.0" ctrl_latitude_hi="0.0" ctrl_longitude_hi="0.0"/>
+      <markings/>
+    </object>
+    <object class="WED_ObjPlacement" id="497" parent_id="394">
+      <children/>
+      <hierarchy name="an2_service_ladder.obj" locked="0" hidden="0"/>
+      <point latitude="49.364080679" longitude="23.567328046" heading="341.76"/>
+      <obj_placement custom_msl="0" msl="0.0" resource="ua_af/gse/an2_service_ladder.obj" show_level="1 Default"/>
+    </object>
+    <object class="WED_AirportNode" id="106" parent_id="101">
+      <children/>
+      <hierarchy name="unnamed entity" locked="0" hidden="0"/>
+      <point latitude="49.368560610" longitude="23.571538300" split="0" ctrl_latitude_lo="0.0" ctrl_longitude_lo="0.0" ctrl_latitude_hi="0.0" ctrl_longitude_hi="0.0"/>
+      <markings/>
+    </object>
+    <object class="WED_AirportNode" id="107" parent_id="101">
+      <children/>
+      <hierarchy name="unnamed entity" locked="0" hidden="0"/>
+      <point latitude="49.370596010" longitude="23.573693090" split="0" ctrl_latitude_lo="0.0" ctrl_longitude_lo="0.0" ctrl_latitude_hi="0.0" ctrl_longitude_hi="0.0"/>
+      <markings/>
+    </object>
+    <object class="WED_ObjPlacement" id="491" parent_id="388">
+      <children/>
+      <hierarchy name="single_6.obj" locked="0" hidden="0"/>
+      <point latitude="49.364523485" longitude="23.566871395" heading="25.52"/>
+      <obj_placement custom_msl="0" msl="0.0" resource="lib/airport/ground/terrain_FX/lawn_tracks/single_6.obj" show_level="1 Default"/>
+    </object>
+    <object class="WED_AirportNode" id="108" parent_id="101">
+      <children/>
+      <hierarchy name="unnamed entity" locked="0" hidden="0"/>
+      <point latitude="49.372406620" longitude="23.570408710" split="0" ctrl_latitude_lo="0.0" ctrl_longitude_lo="0.0" ctrl_latitude_hi="0.0" ctrl_longitude_hi="0.0"/>
+      <markings/>
+    </object>
+    <object class="WED_AirportNode" id="109" parent_id="101">
+      <children/>
+      <hierarchy name="unnamed entity" locked="0" hidden="0"/>
+      <point latitude="49.370691970" longitude="23.567911550" split="0" ctrl_latitude_lo="0.0" ctrl_longitude_lo="0.0" ctrl_latitude_hi="0.0" ctrl_longitude_hi="0.0"/>
+      <markings/>
+    </object>
+    <object class="WED_AirportNode" id="110" parent_id="101">
+      <children/>
+      <hierarchy name="unnamed entity" locked="0" hidden="0"/>
+      <point latitude="49.370137210" longitude="23.566083820" split="0" ctrl_latitude_lo="0.0" ctrl_longitude_lo="0.0" ctrl_latitude_hi="0.0" ctrl_longitude_hi="0.0"/>
+      <markings/>
+    </object>
+    <object class="WED_AirportNode" id="111" parent_id="101">
+      <children/>
+      <hierarchy name="unnamed entity" locked="0" hidden="0"/>
+      <point latitude="49.369279870" longitude="23.566289790" split="0" ctrl_latitude_lo="0.0" ctrl_longitude_lo="0.0" ctrl_latitude_hi="0.0" ctrl_longitude_hi="0.0"/>
+      <markings/>
+    </object>
+    <object class="WED_AirportNode" id="112" parent_id="101">
+      <children/>
+      <hierarchy name="unnamed entity" locked="0" hidden="0"/>
+      <point latitude="49.367850940" longitude="23.565079980" split="0" ctrl_latitude_lo="0.0" ctrl_longitude_lo="0.0" ctrl_latitude_hi="0.0" ctrl_longitude_hi="0.0"/>
+      <markings/>
+    </object>
+    <object class="WED_AirportNode" id="113" parent_id="101">
+      <children/>
+      <hierarchy name="unnamed entity" locked="0" hidden="0"/>
+      <point latitude="49.366421960" longitude="23.562917830" split="0" ctrl_latitude_lo="0.0" ctrl_longitude_lo="0.0" ctrl_latitude_hi="0.0" ctrl_longitude_hi="0.0"/>
+      <markings/>
+    </object>
+    <object class="WED_AirportChain" id="114" parent_id="10">
+      <children>
+        <child id="115"/>
+        <child id="116"/>
+        <child id="117"/>
+        <child id="118"/>
+        <child id="119"/>
+      </children>
+      <hierarchy name="Linear Feature 17" locked="0" hidden="0"/>
+      <airport_chain closed="0"/>
+    </object>
+    <object class="WED_AirportNode" id="115" parent_id="114">
+      <children/>
+      <hierarchy name="unnamed entity" locked="0" hidden="0"/>
+      <point latitude="49.364983110" longitude="23.566268050" split="0" ctrl_latitude_lo="0.0" ctrl_longitude_lo="0.0" ctrl_latitude_hi="0.0" ctrl_longitude_hi="0.0"/>
+      <markings>
+        <marking value="Solid Yellow"/>
+      </markings>
+    </object>
+    <object class="WED_ObjPlacement" id="499" parent_id="394">
+      <children/>
+      <hierarchy name="fire_extinguisher_4.obj" locked="0" hidden="0"/>
+      <point latitude="49.364071164" longitude="23.567315571" heading="305.00"/>
+      <obj_placement custom_msl="0" msl="0.0" resource="lib/airport/Common_Elements/Miscellaneous/fire_extinguisher_4.obj" show_level="1 Default"/>
+    </object>
+    <object class="WED_AirportNode" id="116" parent_id="114">
+      <children/>
+      <hierarchy name="unnamed entity" locked="0" hidden="0"/>
+      <point latitude="49.364980490" longitude="23.566171650" split="0" ctrl_latitude_lo="0.0" ctrl_longitude_lo="0.0" ctrl_latitude_hi="0.0" ctrl_longitude_hi="0.0"/>
+      <markings>
+        <marking value="Solid Yellow"/>
+      </markings>
+    </object>
+    <object class="WED_AirportNode" id="117" parent_id="114">
+      <children/>
+      <hierarchy name="unnamed entity" locked="0" hidden="0"/>
+      <point latitude="49.364955570" longitude="23.566073250" split="0" ctrl_latitude_lo="0.0" ctrl_longitude_lo="0.0" ctrl_latitude_hi="0.0" ctrl_longitude_hi="0.0"/>
+      <markings>
+        <marking value="Solid Yellow"/>
+      </markings>
+    </object>
+    <object class="WED_AirportNode" id="118" parent_id="114">
+      <children/>
+      <hierarchy name="unnamed entity" locked="0" hidden="0"/>
+      <point latitude="49.364935890" longitude="23.566021030" split="0" ctrl_latitude_lo="0.0" ctrl_longitude_lo="0.0" ctrl_latitude_hi="0.0" ctrl_longitude_hi="0.0"/>
+      <markings>
+        <marking value="Solid Yellow"/>
+      </markings>
+    </object>
+    <object class="WED_AirportNode" id="119" parent_id="114">
+      <children/>
+      <hierarchy name="unnamed entity" locked="0" hidden="0"/>
+      <point latitude="49.364917530" longitude="23.565968820" split="0" ctrl_latitude_lo="0.0" ctrl_longitude_lo="0.0" ctrl_latitude_hi="0.0" ctrl_longitude_hi="0.0"/>
+      <markings/>
+    </object>
+    <object class="WED_ObjPlacement" id="455" parent_id="388">
+      <children/>
+      <hierarchy name="single_6.obj" locked="0" hidden="0"/>
+      <point latitude="49.370665160" longitude="23.571816482" heading="228.52"/>
+      <obj_placement custom_msl="0" msl="0.0" resource="lib/airport/ground/terrain_FX/lawn_tracks/single_6.obj" show_level="1 Default"/>
+    </object>
+    <object class="WED_AirportChain" id="120" parent_id="10">
+      <children>
+        <child id="121"/>
+        <child id="122"/>
+        <child id="123"/>
+        <child id="124"/>
+        <child id="125"/>
+        <child id="126"/>
+        <child id="127"/>
+      </children>
+      <hierarchy name="Linear Feature 16" locked="0" hidden="0"/>
+      <airport_chain closed="0"/>
+    </object>
+    <object class="WED_AirportNode" id="121" parent_id="120">
+      <children/>
+      <hierarchy name="unnamed entity" locked="0" hidden="0"/>
+      <point latitude="49.364985730" longitude="23.566272070" split="0" ctrl_latitude_lo="0.0" ctrl_longitude_lo="0.0" ctrl_latitude_hi="0.0" ctrl_longitude_hi="0.0"/>
+      <markings>
+        <marking value="Solid Yellow"/>
+      </markings>
+    </object>
+    <object class="WED_ObjPlacement" id="449" parent_id="388">
+      <children/>
+      <hierarchy name="single_6.obj" locked="0" hidden="0"/>
+      <point latitude="49.361778042" longitude="23.561742483" heading="209.52"/>
+      <obj_placement custom_msl="0" msl="0.0" resource="lib/airport/ground/terrain_FX/lawn_tracks/single_6.obj" show_level="1 Default"/>
+    </object>
+    <object class="WED_AirportNode" id="122" parent_id="120">
+      <children/>
+      <hierarchy name="unnamed entity" locked="0" hidden="0"/>
+      <point latitude="49.364985730" longitude="23.566270060" split="0" ctrl_latitude_lo="0.0" ctrl_longitude_lo="0.0" ctrl_latitude_hi="0.0" ctrl_longitude_hi="0.0"/>
+      <markings>
+        <marking value="Solid Yellow"/>
+      </markings>
+    </object>
+    <object class="WED_AirportNode" id="123" parent_id="120">
+      <children/>
+      <hierarchy name="unnamed entity" locked="0" hidden="0"/>
+      <point latitude="49.365005410" longitude="23.566262030" split="0" ctrl_latitude_lo="0.0" ctrl_longitude_lo="0.0" ctrl_latitude_hi="0.0" ctrl_longitude_hi="0.0"/>
+      <markings>
+        <marking value="Solid Yellow"/>
+      </markings>
+    </object>
+    <object class="WED_AirportNode" id="124" parent_id="120">
+      <children/>
+      <hierarchy name="unnamed entity" locked="0" hidden="0"/>
+      <point latitude="49.365055250" longitude="23.566247970" split="0" ctrl_latitude_lo="0.0" ctrl_longitude_lo="0.0" ctrl_latitude_hi="0.0" ctrl_longitude_hi="0.0"/>
+      <markings>
+        <marking value="Solid Yellow"/>
+      </markings>
+    </object>
+    <object class="WED_AirportNode" id="125" parent_id="120">
+      <children/>
+      <hierarchy name="unnamed entity" locked="0" hidden="0"/>
+      <point latitude="49.365098530" longitude="23.566243950" split="0" ctrl_latitude_lo="0.0" ctrl_longitude_lo="0.0" ctrl_latitude_hi="0.0" ctrl_longitude_hi="0.0"/>
+      <markings>
+        <marking value="Solid Yellow"/>
+      </markings>
+    </object>
+    <object class="WED_ObjPlacement" id="453" parent_id="388">
+      <children/>
+      <hierarchy name="single_4.obj" locked="0" hidden="0"/>
+      <point latitude="49.361675646" longitude="23.562019812" heading="229.52"/>
+      <obj_placement custom_msl="0" msl="0.0" resource="lib/airport/ground/terrain_FX/lawn_tracks/single_4.obj" show_level="1 Default"/>
+    </object>
+    <object class="WED_AirportNode" id="126" parent_id="120">
+      <children/>
+      <hierarchy name="unnamed entity" locked="0" hidden="0"/>
+      <point latitude="49.365149680" longitude="23.566243950" split="0" ctrl_latitude_lo="0.0" ctrl_longitude_lo="0.0" ctrl_latitude_hi="0.0" ctrl_longitude_hi="0.0"/>
+      <markings>
+        <marking value="Solid Yellow"/>
+      </markings>
+    </object>
+    <object class="WED_AirportNode" id="127" parent_id="120">
+      <children/>
+      <hierarchy name="unnamed entity" locked="0" hidden="0"/>
+      <point latitude="49.365190340" longitude="23.566260020" split="0" ctrl_latitude_lo="0.0" ctrl_longitude_lo="0.0" ctrl_latitude_hi="0.0" ctrl_longitude_hi="0.0"/>
+      <markings/>
+    </object>
+    <object class="WED_AirportChain" id="128" parent_id="10">
+      <children>
+        <child id="129"/>
+        <child id="130"/>
+        <child id="131"/>
+        <child id="132"/>
+        <child id="133"/>
+        <child id="134"/>
+      </children>
+      <hierarchy name="Linear Feature 15" locked="0" hidden="0"/>
+      <airport_chain closed="0"/>
+    </object>
+    <object class="WED_TextureNode" id="314" parent_id="310">
+      <children/>
+      <hierarchy name="Point 0/3" locked="0" hidden="0"/>
+      <point latitude="49.370410126" longitude="23.571790744"/>
+      <texture_node s="0.9000" t="0.2000"/>
+    </object>
+    <object class="WED_AirportNode" id="129" parent_id="128">
+      <children/>
+      <hierarchy name="unnamed entity" locked="0" hidden="0"/>
+      <point latitude="49.364155890" longitude="23.567356950" split="0" ctrl_latitude_lo="0.0" ctrl_longitude_lo="0.0" ctrl_latitude_hi="0.0" ctrl_longitude_hi="0.0"/>
+      <markings>
+        <marking value="Solid Yellow"/>
+      </markings>
+    </object>
+    <object class="WED_AirportNode" id="130" parent_id="128">
+      <children/>
+      <hierarchy name="unnamed entity" locked="0" hidden="0"/>
+      <point latitude="49.364172540" longitude="23.567312330" split="0" ctrl_latitude_lo="0.0" ctrl_longitude_lo="0.0" ctrl_latitude_hi="0.0" ctrl_longitude_hi="0.0"/>
+      <markings>
+        <marking value="Solid Yellow"/>
+      </markings>
+    </object>
+    <object class="WED_SimpleBoundaryNode" id="260" parent_id="249">
+      <children/>
+      <hierarchy name="Point 0/10" locked="0" hidden="0"/>
+      <point latitude="49.361959012" longitude="23.566644919"/>
+    </object>
+    <object class="WED_AirportNode" id="131" parent_id="128">
+      <children/>
+      <hierarchy name="unnamed entity" locked="0" hidden="0"/>
+      <point latitude="49.364206640" longitude="23.567262120" split="0" ctrl_latitude_lo="0.0" ctrl_longitude_lo="0.0" ctrl_latitude_hi="0.0" ctrl_longitude_hi="0.0"/>
+      <markings>
+        <marking value="Solid Yellow"/>
+      </markings>
+    </object>
+    <object class="WED_AirportNode" id="132" parent_id="128">
+      <children/>
+      <hierarchy name="unnamed entity" locked="0" hidden="0"/>
+      <point latitude="49.364248610" longitude="23.567242040" split="0" ctrl_latitude_lo="0.0" ctrl_longitude_lo="0.0" ctrl_latitude_hi="0.0" ctrl_longitude_hi="0.0"/>
+      <markings>
+        <marking value="Solid Yellow"/>
+      </markings>
+    </object>
+    <object class="WED_TextureNode" id="318" parent_id="316">
+      <children/>
+      <hierarchy name="Point 0/1" locked="0" hidden="0"/>
+      <point latitude="49.370506981" longitude="23.571861210"/>
+      <texture_node s="0.9500" t="0.0"/>
+    </object>
+    <object class="WED_AirportNode" id="133" parent_id="128">
+      <children/>
+      <hierarchy name="unnamed entity" locked="0" hidden="0"/>
+      <point latitude="49.364276160" longitude="23.567242040" split="0" ctrl_latitude_lo="0.0" ctrl_longitude_lo="0.0" ctrl_latitude_hi="0.0" ctrl_longitude_hi="0.0"/>
+      <markings>
+        <marking value="Solid Yellow"/>
+      </markings>
+    </object>
+    <object class="WED_AirportNode" id="134" parent_id="128">
+      <children/>
+      <hierarchy name="unnamed entity" locked="0" hidden="0"/>
+      <point latitude="49.364305080" longitude="23.567247680" split="0" ctrl_latitude_lo="0.0" ctrl_longitude_lo="0.0" ctrl_latitude_hi="0.0" ctrl_longitude_hi="0.0"/>
+      <markings/>
+    </object>
+    <object class="WED_TextureNode" id="312" parent_id="310">
+      <children/>
+      <hierarchy name="Point 0/1" locked="0" hidden="0"/>
+      <point latitude="49.370485846" longitude="23.571912774"/>
+      <texture_node s="0.9500" t="0.0"/>
+    </object>
+    <object class="WED_AirportChain" id="135" parent_id="10">
+      <children>
+        <child id="136"/>
+        <child id="137"/>
+        <child id="138"/>
+        <child id="139"/>
+        <child id="140"/>
+        <child id="141"/>
+        <child id="142"/>
+        <child id="143"/>
+        <child id="144"/>
+        <child id="145"/>
+        <child id="146"/>
+        <child id="147"/>
+        <child id="148"/>
+        <child id="149"/>
+        <child id="150"/>
+      </children>
+      <hierarchy name="Linear Feature 14" locked="0" hidden="0"/>
+      <airport_chain closed="0"/>
+    </object>
+    <object class="WED_AirportNode" id="136" parent_id="135">
+      <children/>
+      <hierarchy name="unnamed entity" locked="0" hidden="0"/>
+      <point latitude="49.363987240" longitude="23.567187960" split="0" ctrl_latitude_lo="0.0" ctrl_longitude_lo="0.0" ctrl_latitude_hi="0.0" ctrl_longitude_hi="0.0"/>
+      <markings>
+        <marking value="Solid Yellow"/>
+      </markings>
+    </object>
+    <object class="WED_SimpleBoundaryNode" id="258" parent_id="249">
+      <children/>
+      <hierarchy name="Point 0/8" locked="0" hidden="0"/>
+      <point latitude="49.361898888" longitude="23.566914104"/>
+    </object>
+    <object class="WED_AirportNode" id="137" parent_id="135">
+      <children/>
+      <hierarchy name="unnamed entity" locked="0" hidden="0"/>
+      <point latitude="49.364009600" longitude="23.567121300" split="0" ctrl_latitude_lo="0.0" ctrl_longitude_lo="0.0" ctrl_latitude_hi="0.0" ctrl_longitude_hi="0.0"/>
+      <markings>
+        <marking value="Solid Yellow"/>
+      </markings>
+    </object>
+    <object class="WED_AirportNode" id="138" parent_id="135">
+      <children/>
+      <hierarchy name="unnamed entity" locked="0" hidden="0"/>
+      <point latitude="49.364035530" longitude="23.567064160" split="0" ctrl_latitude_lo="0.0" ctrl_longitude_lo="0.0" ctrl_latitude_hi="0.0" ctrl_longitude_hi="0.0"/>
+      <markings>
+        <marking value="Solid Yellow"/>
+      </markings>
+    </object>
+    <object class="WED_ForestPlacement" id="268" parent_id="181">
+      <children>
+        <child id="269"/>
+      </children>
+      <hierarchy name="aspen_medium.for" locked="0" hidden="0"/>
+      <forest_placement density="1.0" resource="lib/vegetation/trees/deciduous/aspen_medium.for" closed="Area"/>
+    </object>
+    <object class="WED_AirportNode" id="139" parent_id="135">
+      <children/>
+      <hierarchy name="unnamed entity" locked="0" hidden="0"/>
+      <point latitude="49.364067150" longitude="23.567048670" split="0" ctrl_latitude_lo="0.0" ctrl_longitude_lo="0.0" ctrl_latitude_hi="0.0" ctrl_longitude_hi="0.0"/>
+      <markings>
+        <marking value="Solid Yellow"/>
+      </markings>
+    </object>
+    <object class="WED_AirportNode" id="140" parent_id="135">
+      <children/>
+      <hierarchy name="unnamed entity" locked="0" hidden="0"/>
+      <point latitude="49.364105110" longitude="23.567048670" split="0" ctrl_latitude_lo="0.0" ctrl_longitude_lo="0.0" ctrl_latitude_hi="0.0" ctrl_longitude_hi="0.0"/>
+      <markings>
+        <marking value="Solid Yellow"/>
+      </markings>
+    </object>
+    <object class="WED_ForestPlacement" id="262" parent_id="181">
+      <children>
+        <child id="263"/>
+      </children>
+      <hierarchy name="elm_big.for" locked="0" hidden="0"/>
+      <forest_placement density="1.0" resource="lib/vegetation/trees/deciduous/elm_big.for" closed="Area"/>
+    </object>
+    <object class="WED_AirportNode" id="141" parent_id="135">
+      <children/>
+      <hierarchy name="unnamed entity" locked="0" hidden="0"/>
+      <point latitude="49.364134840" longitude="23.567066100" split="0" ctrl_latitude_lo="0.0" ctrl_longitude_lo="0.0" ctrl_latitude_hi="0.0" ctrl_longitude_hi="0.0"/>
+      <markings>
+        <marking value="Solid Yellow"/>
+      </markings>
+    </object>
+    <object class="WED_AirportNode" id="142" parent_id="135">
+      <children/>
+      <hierarchy name="unnamed entity" locked="0" hidden="0"/>
+      <point latitude="49.364290440" longitude="23.567233650" split="0" ctrl_latitude_lo="0.0" ctrl_longitude_lo="0.0" ctrl_latitude_hi="0.0" ctrl_longitude_hi="0.0"/>
+      <markings>
+        <marking value="Solid Yellow"/>
+      </markings>
+    </object>
+    <object class="WED_SimpleBoundaryNode" id="256" parent_id="249">
+      <children/>
+      <hierarchy name="Point 0/6" locked="0" hidden="0"/>
+      <point latitude="49.362020046" longitude="23.567022895"/>
+    </object>
+    <object class="WED_AirportNode" id="143" parent_id="135">
+      <children/>
+      <hierarchy name="unnamed entity" locked="0" hidden="0"/>
+      <point latitude="49.364364440" longitude="23.567310160" split="0" ctrl_latitude_lo="0.0" ctrl_longitude_lo="0.0" ctrl_latitude_hi="0.0" ctrl_longitude_hi="0.0"/>
+      <markings>
+        <marking value="Solid Yellow"/>
+      </markings>
+    </object>
+    <object class="WED_AirportNode" id="144" parent_id="135">
+      <children/>
+      <hierarchy name="unnamed entity" locked="0" hidden="0"/>
+      <point latitude="49.364396700" longitude="23.567332430" split="0" ctrl_latitude_lo="0.0" ctrl_longitude_lo="0.0" ctrl_latitude_hi="0.0" ctrl_longitude_hi="0.0"/>
+      <markings>
+        <marking value="Solid Yellow"/>
+      </markings>
+    </object>
+    <object class="WED_SimpleBoundaryNode" id="266" parent_id="263">
+      <children/>
+      <hierarchy name="Point 0/2" locked="0" hidden="0"/>
+      <point latitude="49.361935327" longitude="23.566371553"/>
+    </object>
+    <object class="WED_AirportNode" id="145" parent_id="135">
+      <children/>
+      <hierarchy name="unnamed entity" locked="0" hidden="0"/>
+      <point latitude="49.364430220" longitude="23.567335340" split="0" ctrl_latitude_lo="-0.000001900" ctrl_longitude_lo="0.0" ctrl_latitude_hi="0.000001900" ctrl_longitude_hi="0.0"/>
+      <markings>
+        <marking value="Solid Yellow"/>
+      </markings>
+    </object>
+    <object class="WED_AirportNode" id="146" parent_id="135">
+      <children/>
+      <hierarchy name="unnamed entity" locked="0" hidden="0"/>
+      <point latitude="49.364496010" longitude="23.567305320" split="0" ctrl_latitude_lo="0.0" ctrl_longitude_lo="0.0" ctrl_latitude_hi="0.0" ctrl_longitude_hi="0.0"/>
+      <markings>
+        <marking value="Solid Yellow"/>
+      </markings>
+    </object>
+    <object class="WED_SimpleBoundaryNode" id="276" parent_id="269">
+      <children/>
+      <hierarchy name="Point 0/6" locked="0" hidden="0"/>
+      <point latitude="49.363216253" longitude="23.566682866"/>
+    </object>
+    <object class="WED_AirportNode" id="147" parent_id="135">
+      <children/>
+      <hierarchy name="unnamed entity" locked="0" hidden="0"/>
+      <point latitude="49.364528260" longitude="23.567273360" split="0" ctrl_latitude_lo="0.0" ctrl_longitude_lo="0.0" ctrl_latitude_hi="0.0" ctrl_longitude_hi="0.0"/>
+      <markings>
+        <marking value="Solid Yellow"/>
+      </markings>
+    </object>
+    <object class="WED_AirportNode" id="148" parent_id="135">
+      <children/>
+      <hierarchy name="unnamed entity" locked="0" hidden="0"/>
+      <point latitude="49.364551670" longitude="23.567222990" split="0" ctrl_latitude_lo="0.0" ctrl_longitude_lo="0.0" ctrl_latitude_hi="0.0" ctrl_longitude_hi="0.0"/>
+      <markings>
+        <marking value="Solid Yellow"/>
+      </markings>
+    </object>
+    <object class="WED_SimpleBoundaryNode" id="270" parent_id="269">
+      <children/>
+      <hierarchy name="Point 0/0" locked="0" hidden="0"/>
+      <point latitude="49.362953986" longitude="23.566580728"/>
+    </object>
+    <object class="WED_AirportNode" id="149" parent_id="135">
+      <children/>
+      <hierarchy name="unnamed entity" locked="0" hidden="0"/>
+      <point latitude="49.364941140" longitude="23.566360420" split="0" ctrl_latitude_lo="0.0" ctrl_longitude_lo="0.0" ctrl_latitude_hi="0.0" ctrl_longitude_hi="0.0"/>
+      <markings>
+        <marking value="Solid Yellow"/>
+      </markings>
+    </object>
+    <object class="WED_AirportNode" id="150" parent_id="135">
+      <children/>
+      <hierarchy name="unnamed entity" locked="0" hidden="0"/>
+      <point latitude="49.364981800" longitude="23.566276070" split="0" ctrl_latitude_lo="0.0" ctrl_longitude_lo="0.0" ctrl_latitude_hi="0.0" ctrl_longitude_hi="0.0"/>
+      <markings/>
+    </object>
+    <object class="WED_SimpleBoundaryNode" id="264" parent_id="263">
+      <children/>
+      <hierarchy name="Point 0/0" locked="0" hidden="0"/>
+      <point latitude="49.362240499" longitude="23.565778785"/>
+    </object>
+    <object class="WED_RampPosition" id="151" parent_id="11">
+      <children/>
+      <hierarchy name="Apron 1" locked="0" hidden="0"/>
+      <point latitude="49.362895040" longitude="23.565483330" heading="104.90"/>
+      <ramp_start type="Tie-Down" traffic="8" width="A" ramp_op_type="General Aviation" airlines=""/>
+    </object>
+    <object class="WED_RampPosition" id="152" parent_id="11">
+      <children/>
+      <hierarchy name="Apron 2" locked="0" hidden="0"/>
+      <point latitude="49.363034590" longitude="23.565979200" heading="-162.10"/>
+      <ramp_start type="Tie-Down" traffic="8" width="A" ramp_op_type="General Aviation" airlines=""/>
+    </object>
+    <object class="WED_SimpleBoundaryNode" id="274" parent_id="269">
+      <children/>
+      <hierarchy name="Point 0/4" locked="0" hidden="0"/>
+      <point latitude="49.363103852" longitude="23.566959899"/>
+    </object>
+    <object class="WED_RampPosition" id="153" parent_id="11">
+      <children/>
+      <hierarchy name="Appron 6" locked="0" hidden="0"/>
+      <point latitude="49.364141090" longitude="23.567394190" heading="-53.80"/>
+      <ramp_start type="Tie-Down" traffic="8" width="A" ramp_op_type="General Aviation" airlines=""/>
+    </object>
+    <object class="WED_RampPosition" id="154" parent_id="11">
+      <children/>
+      <hierarchy name="Appron 3" locked="0" hidden="0"/>
+      <point latitude="49.363990680" longitude="23.567206340" heading="303.80"/>
+      <ramp_start type="Tie-Down" traffic="8" width="A" ramp_op_type="None" airlines=""/>
+    </object>
+    <object class="WED_DrapedOrthophoto" id="284" parent_id="285">
+      <children>
+        <child id="286"/>
+      </children>
+      <hierarchy name="markings.pol" locked="0" hidden="0"/>
+      <draped_orthophoto heading="-57.0" resource="lib/airport/markings/grass_runway/markings.pol" decal="" tex_top="0.3000" tex_bottom="0.0500" tex_left="0.4000" tex_right="0.5500"/>
+    </object>
+    <object class="WED_TowerViewpoint" id="155" parent_id="17">
+      <children/>
+      <hierarchy name="Drohobych" locked="0" hidden="0"/>
+      <point latitude="49.362160442" longitude="23.565429464"/>
+      <tower_viewpoint height="4.6"/>
+    </object>
+    <object class="WED_Windsock" id="156" parent_id="18">
+      <children/>
+      <hierarchy name="New Windsock 2" locked="0" hidden="0"/>
+      <point latitude="49.363331490" longitude="23.566793270"/>
+      <windsock lit="0"/>
+    </object>
+    <object class="WED_SimpleBoundaryNode" id="278" parent_id="269">
+      <children/>
+      <hierarchy name="Point 0/8" locked="0" hidden="0"/>
+      <point latitude="49.363065472" longitude="23.566495379"/>
+    </object>
+    <object class="WED_ATCFrequency" id="157" parent_id="6">
+      <children/>
+      <hierarchy name="Fantik"/>
+      <atc_frequency kind="Tower" freq="118.350"/>
+    </object>
+    <object class="WED_Group" id="158" parent_id="5">
+      <children>
+        <child id="159"/>
+        <child id="162"/>
+        <child id="165"/>
+        <child id="168"/>
+        <child id="171"/>
+        <child id="174"/>
+        <child id="177"/>
+      </children>
+      <hierarchy name="Exclusion Zones" locked="0" hidden="0"/>
+    </object>
+    <object class="WED_SimpleBoundaryNode" id="272" parent_id="269">
+      <children/>
+      <hierarchy name="Point 0/2" locked="0" hidden="0"/>
+      <point latitude="49.362944847" longitude="23.566857759"/>
+    </object>
+    <object class="WED_ExclusionZone" id="159" parent_id="158">
+      <children>
+        <child id="160"/>
+        <child id="161"/>
+      </children>
+      <hierarchy name="Exclusion Zone" locked="0" hidden="0"/>
+      <excluzions>
+        <exclusion value="Forests"/>
+      </excluzions>
+    </object>
+    <object class="WED_SimpleBoundaryNode" id="160" parent_id="159">
+      <children/>
+      <hierarchy name="e1" locked="0" hidden="0"/>
+      <point latitude="49.364342000" longitude="23.568852000"/>
+    </object>
+    <object class="WED_SimpleBoundaryNode" id="161" parent_id="159">
+      <children/>
+      <hierarchy name="e2" locked="0" hidden="0"/>
+      <point latitude="49.366176000" longitude="23.571316000"/>
+    </object>
+    <object class="WED_ExclusionZone" id="162" parent_id="158">
+      <children>
+        <child id="163"/>
+        <child id="164"/>
+      </children>
+      <hierarchy name="Exclusion Zone" locked="0" hidden="0"/>
+      <excluzions>
+        <exclusion value="Objects"/>
+        <exclusion value="Facades"/>
+        <exclusion value="Forests"/>
+        <exclusion value="Road Networks"/>
+      </excluzions>
+    </object>
+    <object class="WED_Ring" id="292" parent_id="291">
+      <children>
+        <child id="293"/>
+        <child id="294"/>
+        <child id="295"/>
+        <child id="296"/>
+      </children>
+      <hierarchy name="Ring" locked="0" hidden="0"/>
+    </object>
+    <object class="WED_SimpleBoundaryNode" id="163" parent_id="162">
+      <children/>
+      <hierarchy name="e1" locked="0" hidden="0"/>
+      <point latitude="49.362548000" longitude="23.562672000"/>
+    </object>
+    <object class="WED_SimpleBoundaryNode" id="164" parent_id="162">
+      <children/>
+      <hierarchy name="e2" locked="0" hidden="0"/>
+      <point latitude="49.367355000" longitude="23.568928000"/>
+    </object>
+    <object class="WED_ExclusionZone" id="165" parent_id="158">
+      <children>
+        <child id="166"/>
+        <child id="167"/>
+      </children>
+      <hierarchy name="Exclusion Zone" locked="0" hidden="0"/>
+      <excluzions>
+        <exclusion value="Forests"/>
+        <exclusion value="Road Networks"/>
+      </excluzions>
+    </object>
+    <object class="WED_SimpleBoundaryNode" id="166" parent_id="165">
+      <children/>
+      <hierarchy name="e1" locked="0" hidden="0"/>
+      <point latitude="49.366090000" longitude="23.567166000"/>
+    </object>
+    <object class="WED_SimpleBoundaryNode" id="167" parent_id="165">
+      <children/>
+      <hierarchy name="e2" locked="0" hidden="0"/>
+      <point latitude="49.372146000" longitude="23.576253000"/>
+    </object>
+    <object class="WED_ExclusionZone" id="168" parent_id="158">
+      <children>
+        <child id="169"/>
+        <child id="170"/>
+      </children>
+      <hierarchy name="Exclusion Zone" locked="0" hidden="0"/>
+      <excluzions>
+        <exclusion value="Forests"/>
+      </excluzions>
+    </object>
+    <object class="WED_TextureNode" id="290" parent_id="286">
+      <children/>
+      <hierarchy name="Point 0/3" locked="0" hidden="0"/>
+      <point latitude="49.363994414" longitude="23.567261340"/>
+      <texture_node s="0.4000" t="0.3000"/>
+    </object>
+    <object class="WED_SimpleBoundaryNode" id="169" parent_id="168">
+      <children/>
+      <hierarchy name="e1" locked="0" hidden="0"/>
+      <point latitude="49.367335000" longitude="23.562572000"/>
+    </object>
+    <object class="WED_SimpleBoundaryNode" id="170" parent_id="168">
+      <children/>
+      <hierarchy name="e2" locked="0" hidden="0"/>
+      <point latitude="49.371461000" longitude="23.567166000"/>
+    </object>
+    <object class="WED_TextureNode" id="300" parent_id="298">
+      <children/>
+      <hierarchy name="Point 0/1" locked="0" hidden="0"/>
+      <point latitude="49.370450382" longitude="23.571984086"/>
+      <texture_node s="0.9500" t="0.0"/>
+    </object>
+    <object class="WED_ExclusionZone" id="171" parent_id="158">
+      <children>
+        <child id="172"/>
+        <child id="173"/>
+      </children>
+      <hierarchy name="Exclusion Zone" locked="0" hidden="0"/>
+      <excluzions>
+        <exclusion value="Forests"/>
+      </excluzions>
+    </object>
+    <object class="WED_SimpleBoundaryNode" id="172" parent_id="171">
+      <children/>
+      <hierarchy name="e1" locked="0" hidden="0"/>
+      <point latitude="49.363191000" longitude="23.559410000"/>
+    </object>
+    <object class="WED_TextureNode" id="294" parent_id="292">
+      <children/>
+      <hierarchy name="Point 0/1" locked="0" hidden="0"/>
+      <point latitude="49.364140254" longitude="23.567308378"/>
+      <texture_node s="0.5500" t="0.0500"/>
+    </object>
+    <object class="WED_SimpleBoundaryNode" id="173" parent_id="171">
+      <children/>
+      <hierarchy name="e2" locked="0" hidden="0"/>
+      <point latitude="49.364919000" longitude="23.562722000"/>
+    </object>
+    <object class="WED_ExclusionZone" id="174" parent_id="158">
+      <children>
+        <child id="175"/>
+        <child id="176"/>
+      </children>
+      <hierarchy name="Exclusion Zone" locked="0" hidden="0"/>
+      <excluzions>
+        <exclusion value="Objects"/>
+        <exclusion value="Facades"/>
+        <exclusion value="Forests"/>
+      </excluzions>
+    </object>
+    <object class="WED_TextureNode" id="288" parent_id="286">
+      <children/>
+      <hierarchy name="Point 0/1" locked="0" hidden="0"/>
+      <point latitude="49.363971134" longitude="23.567140172"/>
+      <texture_node s="0.5500" t="0.0500"/>
+    </object>
+    <object class="WED_SimpleBoundaryNode" id="175" parent_id="174">
+      <children/>
+      <hierarchy name="e1" locked="0" hidden="0"/>
+      <point latitude="49.360808000" longitude="23.562349000"/>
+    </object>
+    <object class="WED_SimpleBoundaryNode" id="176" parent_id="174">
+      <children/>
+      <hierarchy name="e2" locked="0" hidden="0"/>
+      <point latitude="49.362511000" longitude="23.567292000"/>
+    </object>
+    <object class="WED_Ring" id="298" parent_id="297">
+      <children>
+        <child id="299"/>
+        <child id="300"/>
+        <child id="301"/>
+        <child id="302"/>
+      </children>
+      <hierarchy name="Ring" locked="0" hidden="0"/>
+    </object>
+    <object class="WED_ExclusionZone" id="177" parent_id="158">
+      <children>
+        <child id="178"/>
+        <child id="179"/>
+      </children>
+      <hierarchy name="Exclusion Zone" locked="0" hidden="0"/>
+      <excluzions>
+        <exclusion value="Objects"/>
+        <exclusion value="Facades"/>
+        <exclusion value="Forests"/>
+      </excluzions>
+    </object>
+    <object class="WED_SimpleBoundaryNode" id="178" parent_id="177">
+      <children/>
+      <hierarchy name="e1" locked="0" hidden="0"/>
+      <point latitude="49.362026000" longitude="23.559249000"/>
+    </object>
+    <object class="WED_TextureNode" id="308" parent_id="304">
+      <children/>
+      <hierarchy name="Point 0/3" locked="0" hidden="0"/>
+      <point latitude="49.370392574" longitude="23.571828045"/>
+      <texture_node s="0.9000" t="0.2000"/>
+    </object>
+    <object class="WED_SimpleBoundaryNode" id="179" parent_id="177">
+      <children/>
+      <hierarchy name="e2" locked="0" hidden="0"/>
+      <point latitude="49.363227000" longitude="23.568156000"/>
+    </object>
+    <object class="WED_ForestPlacement" id="180" parent_id="181">
+      <children>
+        <child id="182"/>
+      </children>
+      <hierarchy name="elm_medium.for" locked="0" hidden="0"/>
+      <forest_placement density="1.0" resource="lib/vegetation/trees/deciduous/elm_medium.for" closed="Points"/>
+    </object>
+    <object class="WED_TextureNode" id="302" parent_id="298">
+      <children/>
+      <hierarchy name="Point 0/3" locked="0" hidden="0"/>
+      <point latitude="49.370374662" longitude="23.571862056"/>
+      <texture_node s="0.9000" t="0.2000"/>
+    </object>
+    <object class="WED_Group" id="181" parent_id="5">
+      <children>
+        <child id="180"/>
+        <child id="187"/>
+        <child id="193"/>
+        <child id="209"/>
+        <child id="218"/>
+        <child id="224"/>
+        <child id="238"/>
+        <child id="248"/>
+        <child id="262"/>
+        <child id="268"/>
+      </children>
+      <hierarchy name="Forests" locked="0" hidden="0"/>
+    </object>
+    <object class="WED_ForestRing" id="182" parent_id="180">
+      <children>
+        <child id="183"/>
+        <child id="184"/>
+        <child id="185"/>
+        <child id="186"/>
+      </children>
+      <hierarchy name="Ring" locked="0" hidden="0"/>
+    </object>
+    <object class="WED_TextureNode" id="296" parent_id="292">
+      <children/>
+      <hierarchy name="Point 0/3" locked="0" hidden="0"/>
+      <point latitude="49.364163767" longitude="23.567429546"/>
+      <texture_node s="0.4000" t="0.3000"/>
+    </object>
+    <object class="WED_SimpleBoundaryNode" id="183" parent_id="182">
+      <children/>
+      <hierarchy name="Point 0/0" locked="0" hidden="0"/>
+      <point latitude="49.361819917" longitude="23.566876357"/>
+    </object>
+    <object class="WED_SimpleBoundaryNode" id="184" parent_id="182">
+      <children/>
+      <hierarchy name="Point 0/1" locked="0" hidden="0"/>
+      <point latitude="49.362051270" longitude="23.566713198"/>
+    </object>
+    <object class="WED_TextureNode" id="306" parent_id="304">
+      <children/>
+      <hierarchy name="Point 0/1" locked="0" hidden="0"/>
+      <point latitude="49.370468293" longitude="23.571950076"/>
+      <texture_node s="0.9500" t="0.0"/>
+    </object>
+    <object class="WED_SimpleBoundaryNode" id="185" parent_id="182">
+      <children/>
+      <hierarchy name="Point 0/2" locked="0" hidden="0"/>
+      <point latitude="49.361875479" longitude="23.566717380"/>
+    </object>
+    <object class="WED_SimpleBoundaryNode" id="186" parent_id="182">
+      <children/>
+      <hierarchy name="Point 0/3" locked="0" hidden="0"/>
+      <point latitude="49.361958366" longitude="23.566584899"/>
+    </object>
+    <object class="WED_Ring" id="316" parent_id="315">
+      <children>
+        <child id="317"/>
+        <child id="318"/>
+        <child id="319"/>
+        <child id="320"/>
+      </children>
+      <hierarchy name="Ring" locked="0" hidden="0"/>
+    </object>
+    <object class="WED_ForestPlacement" id="187" parent_id="181">
+      <children>
+        <child id="188"/>
+      </children>
+      <hierarchy name="shrubs_big.for" locked="0" hidden="0"/>
+      <forest_placement density="1.0" resource="lib/vegetation/trees/deciduous/shrubs_big.for" closed="Points"/>
+    </object>
+    <object class="WED_ForestRing" id="188" parent_id="187">
+      <children>
+        <child id="189"/>
+        <child id="190"/>
+        <child id="191"/>
+        <child id="192"/>
+      </children>
+      <hierarchy name="Ring" locked="0" hidden="0"/>
+    </object>
+    <object class="WED_Ring" id="310" parent_id="309">
+      <children>
+        <child id="311"/>
+        <child id="312"/>
+        <child id="313"/>
+        <child id="314"/>
+      </children>
+      <hierarchy name="Ring" locked="0" hidden="0"/>
+    </object>
+    <object class="WED_SimpleBoundaryNode" id="189" parent_id="188">
+      <children/>
+      <hierarchy name="Point 0/0" locked="0" hidden="0"/>
+      <point latitude="49.362298374" longitude="23.565902365"/>
+    </object>
+    <object class="WED_SimpleBoundaryNode" id="190" parent_id="188">
+      <children/>
+      <hierarchy name="Point 0/1" locked="0" hidden="0"/>
+      <point latitude="49.362323557" longitude="23.565962610"/>
+    </object>
+    <object class="WED_Ring" id="304" parent_id="303">
+      <children>
+        <child id="305"/>
+        <child id="306"/>
+        <child id="307"/>
+        <child id="308"/>
+      </children>
+      <hierarchy name="Ring" locked="0" hidden="0"/>
+    </object>
+    <object class="WED_SimpleBoundaryNode" id="191" parent_id="188">
+      <children/>
+      <hierarchy name="Point 0/2" locked="0" hidden="0"/>
+      <point latitude="49.362308272" longitude="23.565824575"/>
+    </object>
+    <object class="WED_SimpleBoundaryNode" id="192" parent_id="188">
+      <children/>
+      <hierarchy name="Point 0/3" locked="0" hidden="0"/>
+      <point latitude="49.362370892" longitude="23.565874934"/>
+    </object>
+    <object class="WED_PolygonPlacement" id="378" parent_id="370">
+      <children>
+        <child id="379"/>
+      </children>
+      <hierarchy name="grass_lawn_tracks_3.pol" locked="0" hidden="0"/>
+      <polygon_placement heading="35.00" resource="lib/airport/ground/terrain/grass_lawn_tracks_3.pol"/>
+    </object>
+    <object class="WED_ForestPlacement" id="193" parent_id="181">
+      <children>
+        <child id="194"/>
+      </children>
+      <hierarchy name="shrubs_medium.for" locked="0" hidden="0"/>
+      <forest_placement density="1.0" resource="lib/vegetation/trees/deciduous/shrubs_medium.for" closed="Points"/>
+    </object>
+    <object class="WED_ForestRing" id="194" parent_id="193">
+      <children>
+        <child id="195"/>
+        <child id="196"/>
+        <child id="197"/>
+        <child id="198"/>
+        <child id="199"/>
+        <child id="200"/>
+        <child id="201"/>
+        <child id="202"/>
+        <child id="203"/>
+        <child id="204"/>
+        <child id="205"/>
+        <child id="206"/>
+        <child id="207"/>
+        <child id="208"/>
+      </children>
+      <hierarchy name="Ring" locked="0" hidden="0"/>
+    </object>
+    <object class="WED_TextureNode" id="324" parent_id="322">
+      <children/>
+      <hierarchy name="Point 0/1" locked="0" hidden="0"/>
+      <point latitude="49.370525250" longitude="23.571822811"/>
+      <texture_node s="0.9500" t="0.0"/>
+    </object>
+    <object class="WED_SimpleBoundaryNode" id="195" parent_id="194">
+      <children/>
+      <hierarchy name="Point 0/0" locked="0" hidden="0"/>
+      <point latitude="49.362281349" longitude="23.565883638"/>
+    </object>
+    <object class="WED_SimpleBoundaryNode" id="196" parent_id="194">
+      <children/>
+      <hierarchy name="Point 0/1" locked="0" hidden="0"/>
+      <point latitude="49.362264878" longitude="23.565908298"/>
+    </object>
+    <object class="WED_SimpleBoundaryNode" id="382" parent_id="379">
+      <children/>
+      <hierarchy name="Point 0/2" locked="0" hidden="0"/>
+      <point latitude="49.368823413" longitude="23.571085011"/>
+    </object>
+    <object class="WED_SimpleBoundaryNode" id="197" parent_id="194">
+      <children/>
+      <hierarchy name="Point 0/2" locked="0" hidden="0"/>
+      <point latitude="49.362280251" longitude="23.565924550"/>
+    </object>
+    <object class="WED_SimpleBoundaryNode" id="198" parent_id="194">
+      <children/>
+      <hierarchy name="Point 0/3" locked="0" hidden="0"/>
+      <point latitude="49.362476260" longitude="23.566001885"/>
+    </object>
+    <object class="WED_SimpleBoundaryNode" id="376" parent_id="371">
+      <children/>
+      <hierarchy name="Point 0/4" locked="0" hidden="0"/>
+      <point latitude="49.364194765" longitude="23.569312629"/>
+    </object>
+    <object class="WED_SimpleBoundaryNode" id="199" parent_id="194">
+      <children/>
+      <hierarchy name="Point 0/4" locked="0" hidden="0"/>
+      <point latitude="49.362229138" longitude="23.565845055"/>
+    </object>
+    <object class="WED_SimpleBoundaryNode" id="200" parent_id="194">
+      <children/>
+      <hierarchy name="Point 0/5" locked="0" hidden="0"/>
+      <point latitude="49.362150072" longitude="23.565972835"/>
+    </object>
+    <object class="WED_Ring" id="322" parent_id="321">
+      <children>
+        <child id="323"/>
+        <child id="324"/>
+        <child id="325"/>
+        <child id="326"/>
+      </children>
+      <hierarchy name="Ring" locked="0" hidden="0"/>
+    </object>
+    <object class="WED_SimpleBoundaryNode" id="201" parent_id="194">
+      <children/>
+      <hierarchy name="Point 0/6" locked="0" hidden="0"/>
+      <point latitude="49.362044416" longitude="23.566105318"/>
+    </object>
+    <object class="WED_SimpleBoundaryNode" id="202" parent_id="194">
+      <children/>
+      <hierarchy name="Point 0/7" locked="0" hidden="0"/>
+      <point latitude="49.361986123" longitude="23.566194568"/>
+    </object>
+    <object class="WED_TextureNode" id="332" parent_id="328">
+      <children/>
+      <hierarchy name="Point 0/3" locked="0" hidden="0"/>
+      <point latitude="49.370465292" longitude="23.571665124"/>
+      <texture_node s="0.9000" t="0.2000"/>
+    </object>
+    <object class="WED_SimpleBoundaryNode" id="203" parent_id="194">
+      <children/>
+      <hierarchy name="Point 0/8" locked="0" hidden="0"/>
+      <point latitude="49.361935116" longitude="23.566264296"/>
+    </object>
+    <object class="WED_SimpleBoundaryNode" id="204" parent_id="194">
+      <children/>
+      <hierarchy name="Point 0/9" locked="0" hidden="0"/>
+      <point latitude="49.361820351" longitude="23.566064876"/>
+    </object>
+    <object class="WED_TextureNode" id="326" parent_id="322">
+      <children/>
+      <hierarchy name="Point 0/3" locked="0" hidden="0"/>
+      <point latitude="49.370449531" longitude="23.571700780"/>
+      <texture_node s="0.9000" t="0.2000"/>
+    </object>
+    <object class="WED_SimpleBoundaryNode" id="205" parent_id="194">
+      <children/>
+      <hierarchy name="Point 0/10" locked="0" hidden="0"/>
+      <point latitude="49.362061721" longitude="23.565816646"/>
+    </object>
+    <object class="WED_SimpleBoundaryNode" id="206" parent_id="194">
+      <children/>
+      <hierarchy name="Point 0/11" locked="0" hidden="0"/>
+      <point latitude="49.362112728" longitude="23.565759469"/>
+    </object>
+    <object class="WED_TextureNode" id="320" parent_id="316">
+      <children/>
+      <hierarchy name="Point 0/3" locked="0" hidden="0"/>
+      <point latitude="49.370431261" longitude="23.571739179"/>
+      <texture_node s="0.9000" t="0.2000"/>
+    </object>
+    <object class="WED_SimpleBoundaryNode" id="207" parent_id="194">
+      <children/>
+      <hierarchy name="Point 0/12" locked="0" hidden="0"/>
+      <point latitude="49.362420894" longitude="23.565941573"/>
+    </object>
+    <object class="WED_SimpleBoundaryNode" id="208" parent_id="194">
+      <children/>
+      <hierarchy name="Point 0/13" locked="0" hidden="0"/>
+      <point latitude="49.362578565" longitude="23.566100687"/>
+    </object>
+    <object class="WED_TextureNode" id="330" parent_id="328">
+      <children/>
+      <hierarchy name="Point 0/1" locked="0" hidden="0"/>
+      <point latitude="49.370541012" longitude="23.571787155"/>
+      <texture_node s="0.9500" t="0.0"/>
+    </object>
+    <object class="WED_ForestPlacement" id="209" parent_id="181">
+      <children>
+        <child id="210"/>
+      </children>
+      <hierarchy name="shrubs_medium.for" locked="0" hidden="0"/>
+      <forest_placement density="1.0" resource="lib/vegetation/trees/deciduous/shrubs_medium.for" closed="Points"/>
+    </object>
+    <object class="WED_ForestRing" id="210" parent_id="209">
+      <children>
+        <child id="211"/>
+        <child id="212"/>
+        <child id="213"/>
+        <child id="214"/>
+        <child id="215"/>
+        <child id="216"/>
+        <child id="217"/>
+      </children>
+      <hierarchy name="Ring" locked="0" hidden="0"/>
+    </object>
+    <object class="WED_Ring" id="340" parent_id="339">
+      <children>
+        <child id="341"/>
+        <child id="342"/>
+        <child id="343"/>
+        <child id="344"/>
+      </children>
+      <hierarchy name="Ring" locked="0" hidden="0"/>
+    </object>
+    <object class="WED_SimpleBoundaryNode" id="211" parent_id="210">
+      <children/>
+      <hierarchy name="Point 0/0" locked="0" hidden="0"/>
+      <point latitude="49.362281349" longitude="23.565883638"/>
+    </object>
+    <object class="WED_SimpleBoundaryNode" id="212" parent_id="210">
+      <children/>
+      <hierarchy name="Point 0/1" locked="0" hidden="0"/>
+      <point latitude="49.362264878" longitude="23.565908298"/>
+    </object>
+    <object class="WED_Ring" id="334" parent_id="333">
+      <children>
+        <child id="335"/>
+        <child id="336"/>
+        <child id="337"/>
+        <child id="338"/>
+      </children>
+      <hierarchy name="Ring" locked="0" hidden="0"/>
+    </object>
+    <object class="WED_SimpleBoundaryNode" id="213" parent_id="210">
+      <children/>
+      <hierarchy name="Point 0/2" locked="0" hidden="0"/>
+      <point latitude="49.362280251" longitude="23.565924550"/>
+    </object>
+    <object class="WED_SimpleBoundaryNode" id="214" parent_id="210">
+      <children/>
+      <hierarchy name="Point 0/3" locked="0" hidden="0"/>
+      <point latitude="49.362476260" longitude="23.566001885"/>
+    </object>
+    <object class="WED_Ring" id="328" parent_id="327">
+      <children>
+        <child id="329"/>
+        <child id="330"/>
+        <child id="331"/>
+        <child id="332"/>
+      </children>
+      <hierarchy name="Ring" locked="0" hidden="0"/>
+    </object>
+    <object class="WED_SimpleBoundaryNode" id="215" parent_id="210">
+      <children/>
+      <hierarchy name="Point 0/4" locked="0" hidden="0"/>
+      <point latitude="49.362164645" longitude="23.565692530"/>
+    </object>
+    <object class="WED_SimpleBoundaryNode" id="216" parent_id="210">
+      <children/>
+      <hierarchy name="Point 0/5" locked="0" hidden="0"/>
+      <point latitude="49.362420894" longitude="23.565941573"/>
+    </object>
+    <object class="WED_TextureNode" id="338" parent_id="334">
+      <children/>
+      <hierarchy name="Point 0/3" locked="0" hidden="0"/>
+      <point latitude="49.363947146" longitude="23.565074117"/>
+      <texture_node s="0.9000" t="0.2000"/>
+    </object>
+    <object class="WED_SimpleBoundaryNode" id="217" parent_id="210">
+      <children/>
+      <hierarchy name="Point 0/6" locked="0" hidden="0"/>
+      <point latitude="49.362578565" longitude="23.566100687"/>
+    </object>
+    <object class="WED_ForestPlacement" id="218" parent_id="181">
+      <children>
+        <child id="219"/>
+      </children>
+      <hierarchy name="aspen_tall.for" locked="0" hidden="0"/>
+      <forest_placement density="1.0" resource="lib/vegetation/trees/deciduous/aspen_tall.for" closed="Area"/>
+    </object>
+    <object class="WED_TextureNode" id="348" parent_id="346">
+      <children/>
+      <hierarchy name="Point 0/1" locked="0" hidden="0"/>
+      <point latitude="49.364059030" longitude="23.565121850"/>
+      <texture_node s="0.9500" t="0.0"/>
+    </object>
+    <object class="WED_ForestRing" id="219" parent_id="218">
+      <children>
+        <child id="220"/>
+        <child id="221"/>
+        <child id="222"/>
+        <child id="223"/>
+      </children>
+      <hierarchy name="Ring" locked="0" hidden="0"/>
+    </object>
+    <object class="WED_SimpleBoundaryNode" id="220" parent_id="219">
+      <children/>
+      <hierarchy name="Point 0/0" locked="0" hidden="0"/>
+      <point latitude="49.362517130" longitude="23.565999346"/>
+    </object>
+    <object class="WED_TextureNode" id="342" parent_id="340">
+      <children/>
+      <hierarchy name="Point 0/1" locked="0" hidden="0"/>
+      <point latitude="49.364042317" longitude="23.565160709"/>
+      <texture_node s="0.9500" t="0.0"/>
+    </object>
+    <object class="WED_SimpleBoundaryNode" id="221" parent_id="219">
+      <children/>
+      <hierarchy name="Point 0/1" locked="0" hidden="0"/>
+      <point latitude="49.362309126" longitude="23.565750615"/>
+    </object>
+    <object class="WED_SimpleBoundaryNode" id="222" parent_id="219">
+      <children/>
+      <hierarchy name="Point 0/2" locked="0" hidden="0"/>
+      <point latitude="49.362262819" longitude="23.565812217"/>
+    </object>
+    <object class="WED_TextureNode" id="336" parent_id="334">
+      <children/>
+      <hierarchy name="Point 0/1" locked="0" hidden="0"/>
+      <point latitude="49.364024406" longitude="23.565196132"/>
+      <texture_node s="0.9500" t="0.0"/>
+    </object>
+    <object class="WED_SimpleBoundaryNode" id="223" parent_id="219">
+      <children/>
+      <hierarchy name="Point 0/3" locked="0" hidden="0"/>
+      <point latitude="49.362490560" longitude="23.566083031"/>
+    </object>
+    <object class="WED_ForestPlacement" id="224" parent_id="181">
+      <children>
+        <child id="225"/>
+      </children>
+      <hierarchy name="aspen_tall.for" locked="0" hidden="0"/>
+      <forest_placement density="1.0" resource="lib/vegetation/trees/deciduous/aspen_tall.for" closed="Area"/>
+    </object>
+    <object class="WED_SimpleBoundaryNode" id="282" parent_id="279">
+      <children/>
+      <hierarchy name="Point 0/1" locked="0" hidden="0"/>
+      <point latitude="49.362056444" longitude="23.565962506"/>
+    </object>
+    <object class="WED_ForestRing" id="225" parent_id="224">
+      <children>
+        <child id="226"/>
+        <child id="227"/>
+        <child id="228"/>
+        <child id="229"/>
+        <child id="230"/>
+        <child id="231"/>
+        <child id="232"/>
+        <child id="233"/>
+        <child id="234"/>
+        <child id="235"/>
+        <child id="236"/>
+        <child id="237"/>
+      </children>
+      <hierarchy name="Ring" locked="0" hidden="0"/>
+    </object>
+    <object class="WED_SimpleBoundaryNode" id="226" parent_id="225">
+      <children/>
+      <hierarchy name="Point 0/0" locked="0" hidden="0"/>
+      <point latitude="49.361156252" longitude="23.565873982"/>
+    </object>
+    <object class="WED_TextureNode" id="356" parent_id="352">
+      <children/>
+      <hierarchy name="Point 0/3" locked="0" hidden="0"/>
+      <point latitude="49.363998484" longitude="23.564957185"/>
+      <texture_node s="0.9000" t="0.2000"/>
+    </object>
+    <object class="WED_SimpleBoundaryNode" id="227" parent_id="225">
+      <children/>
+      <hierarchy name="Point 0/1" locked="0" hidden="0"/>
+      <point latitude="49.360981784" longitude="23.565659084"/>
+    </object>
+    <object class="WED_SimpleBoundaryNode" id="228" parent_id="225">
+      <children/>
+      <hierarchy name="Point 0/2" locked="0" hidden="0"/>
+      <point latitude="49.360824370" longitude="23.565663100"/>
+    </object>
+    <object class="WED_Ring" id="286" parent_id="284">
+      <children>
+        <child id="287"/>
+        <child id="288"/>
+        <child id="289"/>
+        <child id="290"/>
+      </children>
+      <hierarchy name="Ring" locked="0" hidden="0"/>
+    </object>
+    <object class="WED_SimpleBoundaryNode" id="229" parent_id="225">
+      <children/>
+      <hierarchy name="Point 0/3" locked="0" hidden="0"/>
+      <point latitude="49.360660397" longitude="23.565494397"/>
+    </object>
+    <object class="WED_SimpleBoundaryNode" id="230" parent_id="225">
+      <children/>
+      <hierarchy name="Point 0/4" locked="0" hidden="0"/>
+      <point latitude="49.360554142" longitude="23.565608874"/>
+    </object>
+    <object class="WED_Group" id="280" parent_id="5">
+      <children>
+        <child id="279"/>
+      </children>
+      <hierarchy name="Lines" locked="0" hidden="0"/>
+    </object>
+    <object class="WED_SimpleBoundaryNode" id="231" parent_id="225">
+      <children/>
+      <hierarchy name="Point 0/5" locked="0" hidden="0"/>
+      <point latitude="49.360538400" longitude="23.565803686"/>
+    </object>
+    <object class="WED_SimpleBoundaryNode" id="232" parent_id="225">
+      <children/>
+      <hierarchy name="Point 0/6" locked="0" hidden="0"/>
+      <point latitude="49.360606613" longitude="23.565994482"/>
+    </object>
+    <object class="WED_TextureNode" id="354" parent_id="352">
+      <children/>
+      <hierarchy name="Point 0/1" locked="0" hidden="0"/>
+      <point latitude="49.364075743" longitude="23.565079200"/>
+      <texture_node s="0.9500" t="0.0"/>
+    </object>
+    <object class="WED_SimpleBoundaryNode" id="233" parent_id="225">
+      <children/>
+      <hierarchy name="Point 0/7" locked="0" hidden="0"/>
+      <point latitude="49.360723362" longitude="23.566042684"/>
+    </object>
+    <object class="WED_SimpleBoundaryNode" id="234" parent_id="225">
+      <children/>
+      <hierarchy name="Point 0/8" locked="0" hidden="0"/>
+      <point latitude="49.360861099" longitude="23.566112979"/>
+    </object>
+    <object class="WED_Ring" id="364" parent_id="363">
+      <children>
+        <child id="365"/>
+        <child id="366"/>
+        <child id="367"/>
+        <child id="368"/>
+      </children>
+      <hierarchy name="Ring" locked="0" hidden="0"/>
+    </object>
+    <object class="WED_SimpleBoundaryNode" id="235" parent_id="225">
+      <children/>
+      <hierarchy name="Point 0/9" locked="0" hidden="0"/>
+      <point latitude="49.360985718" longitude="23.566219425"/>
+    </object>
+    <object class="WED_SimpleBoundaryNode" id="236" parent_id="225">
+      <children/>
+      <hierarchy name="Point 0/10" locked="0" hidden="0"/>
+      <point latitude="49.361061801" longitude="23.566319845"/>
+    </object>
+    <object class="WED_Ring" id="358" parent_id="357">
+      <children>
+        <child id="359"/>
+        <child id="360"/>
+        <child id="361"/>
+        <child id="362"/>
+      </children>
+      <hierarchy name="Ring" locked="0" hidden="0"/>
+    </object>
+    <object class="WED_SimpleBoundaryNode" id="237" parent_id="225">
+      <children/>
+      <hierarchy name="Point 0/11" locked="0" hidden="0"/>
+      <point latitude="49.361168057" longitude="23.566203360"/>
+    </object>
+    <object class="WED_ForestPlacement" id="238" parent_id="181">
+      <children>
+        <child id="239"/>
+      </children>
+      <hierarchy name="aspen_tall.for" locked="0" hidden="0"/>
+      <forest_placement density="1.0" resource="lib/vegetation/trees/deciduous/aspen_tall.for" closed="Area"/>
+    </object>
+    <object class="WED_Ring" id="352" parent_id="351">
+      <children>
+        <child id="353"/>
+        <child id="354"/>
+        <child id="355"/>
+        <child id="356"/>
+      </children>
+      <hierarchy name="Ring" locked="0" hidden="0"/>
+    </object>
+    <object class="WED_ForestRing" id="239" parent_id="238">
+      <children>
+        <child id="240"/>
+        <child id="241"/>
+        <child id="242"/>
+        <child id="243"/>
+        <child id="244"/>
+        <child id="245"/>
+        <child id="246"/>
+        <child id="247"/>
+      </children>
+      <hierarchy name="Ring" locked="0" hidden="0"/>
+    </object>
+    <object class="WED_SimpleBoundaryNode" id="240" parent_id="239">
+      <children/>
+      <hierarchy name="Point 0/0" locked="0" hidden="0"/>
+      <point latitude="49.361351708" longitude="23.565570711"/>
+    </object>
+    <object class="WED_TextureNode" id="362" parent_id="358">
+      <children/>
+      <hierarchy name="Point 0/3" locked="0" hidden="0"/>
+      <point latitude="49.364015197" longitude="23.564923065"/>
+      <texture_node s="0.9000" t="0.2000"/>
+    </object>
+    <object class="WED_SimpleBoundaryNode" id="241" parent_id="239">
+      <children/>
+      <hierarchy name="Point 0/1" locked="0" hidden="0"/>
+      <point latitude="49.361311043" longitude="23.565679165"/>
+    </object>
+    <object class="WED_SimpleBoundaryNode" id="242" parent_id="239">
+      <children/>
+      <hierarchy name="Point 0/2" locked="0" hidden="0"/>
+      <point latitude="49.361388438" longitude="23.565932225"/>
+    </object>
+    <object class="WED_SimpleBoundaryNode" id="372" parent_id="371">
+      <children/>
+      <hierarchy name="Point 0/0" locked="0" hidden="0"/>
+      <point latitude="49.365016604" longitude="23.566674781"/>
+    </object>
+    <object class="WED_SimpleBoundaryNode" id="243" parent_id="239">
+      <children/>
+      <hierarchy name="Point 0/3" locked="0" hidden="0"/>
+      <point latitude="49.361507810" longitude="23.566092898"/>
+    </object>
+    <object class="WED_SimpleBoundaryNode" id="244" parent_id="239">
+      <children/>
+      <hierarchy name="Point 0/4" locked="0" hidden="0"/>
+      <point latitude="49.361625871" longitude="23.566076832"/>
+    </object>
+    <object class="WED_TextureNode" id="366" parent_id="364">
+      <children/>
+      <hierarchy name="Point 0/1" locked="0" hidden="0"/>
+      <point latitude="49.364109789" longitude="23.565009064"/>
+      <texture_node s="0.9500" t="0.0"/>
+    </object>
+    <object class="WED_SimpleBoundaryNode" id="245" parent_id="239">
+      <children/>
+      <hierarchy name="Point 0/5" locked="0" hidden="0"/>
+      <point latitude="49.361746556" longitude="23.565781595"/>
+    </object>
+    <object class="WED_SimpleBoundaryNode" id="246" parent_id="239">
+      <children/>
+      <hierarchy name="Point 0/6" locked="0" hidden="0"/>
+      <point latitude="49.361551099" longitude="23.565464265"/>
+    </object>
+    <object class="WED_TextureNode" id="360" parent_id="358">
+      <children/>
+      <hierarchy name="Point 0/1" locked="0" hidden="0"/>
+      <point latitude="49.364092456" longitude="23.565045080"/>
+      <texture_node s="0.9500" t="0.0"/>
+    </object>
+    <object class="WED_SimpleBoundaryNode" id="247" parent_id="239">
+      <children/>
+      <hierarchy name="Point 0/7" locked="0" hidden="0"/>
+      <point latitude="49.361454027" longitude="23.565389954"/>
+    </object>
+    <object class="WED_ForestPlacement" id="248" parent_id="181">
+      <children>
+        <child id="249"/>
+      </children>
+      <hierarchy name="elm_big.for" locked="0" hidden="0"/>
+      <forest_placement density="1.0" resource="lib/vegetation/trees/deciduous/elm_big.for" closed="Area"/>
+    </object>
+    <object class="WED_Group" id="370" parent_id="5">
+      <children>
+        <child id="369"/>
+        <child id="378"/>
+      </children>
+      <hierarchy name="Draped Polygons" locked="0" hidden="0"/>
+    </object>
+    <object class="WED_ForestRing" id="249" parent_id="248">
+      <children>
+        <child id="250"/>
+        <child id="251"/>
+        <child id="252"/>
+        <child id="253"/>
+        <child id="254"/>
+        <child id="255"/>
+        <child id="256"/>
+        <child id="257"/>
+        <child id="258"/>
+        <child id="259"/>
+        <child id="260"/>
+        <child id="261"/>
+      </children>
+      <hierarchy name="Ring" locked="0" hidden="0"/>
+    </object>
+    <object class="WED_SimpleBoundaryNode" id="250" parent_id="249">
+      <children/>
+      <hierarchy name="Point 0/0" locked="0" hidden="0"/>
+      <point latitude="49.362083814" longitude="23.566709078"/>
+    </object>
+    <object class="WED_SimpleBoundaryNode" id="380" parent_id="379">
+      <children/>
+      <hierarchy name="Point 0/0" locked="0" hidden="0"/>
+      <point latitude="49.365352555" longitude="23.567142332"/>
+    </object>
+    <object class="WED_SimpleBoundaryNode" id="251" parent_id="249">
+      <children/>
+      <hierarchy name="Point 0/1" locked="0" hidden="0"/>
+      <point latitude="49.361989985" longitude="23.566522182"/>
+    </object>
+    <object class="WED_SimpleBoundaryNode" id="252" parent_id="249">
+      <children/>
+      <hierarchy name="Point 0/2" locked="0" hidden="0"/>
+      <point latitude="49.361872471" longitude="23.566603077"/>
+    </object>
+    <object class="WED_SimpleBoundaryNode" id="374" parent_id="371">
+      <children/>
+      <hierarchy name="Point 0/2" locked="0" hidden="0"/>
+      <point latitude="49.363259833" longitude="23.566758472"/>
+    </object>
+    <object class="WED_SimpleBoundaryNode" id="253" parent_id="249">
+      <children/>
+      <hierarchy name="Point 0/3" locked="0" hidden="0"/>
+      <point latitude="49.361788662" longitude="23.566872261"/>
+    </object>
+    <object class="WED_SimpleBoundaryNode" id="254" parent_id="249">
+      <children/>
+      <hierarchy name="Point 0/4" locked="0" hidden="0"/>
+      <point latitude="49.361826011" longitude="23.566964314"/>
+    </object>
+    <object class="WED_TextureNode" id="368" parent_id="364">
+      <children/>
+      <hierarchy name="Point 0/3" locked="0" hidden="0"/>
+      <point latitude="49.364032529" longitude="23.564887049"/>
+      <texture_node s="0.9000" t="0.2000"/>
+    </object>
+    <object class="WED_SimpleBoundaryNode" id="255" parent_id="249">
+      <children/>
+      <hierarchy name="Point 0/5" locked="0" hidden="0"/>
+      <point latitude="49.361925305" longitude="23.567056368"/>
+    </object>
+    <object class="WED_SimpleBoundaryNode" id="257" parent_id="249">
+      <children/>
+      <hierarchy name="Point 0/7" locked="0" hidden="0"/>
+      <point latitude="49.361948991" longitude="23.566929447"/>
+    </object>
+    <object class="WED_SimpleBoundaryNode" id="259" parent_id="249">
+      <children/>
+      <hierarchy name="Point 0/9" locked="0" hidden="0"/>
+      <point latitude="49.361920751" longitude="23.566753709"/>
+    </object>
+    <object class="WED_SimpleBoundaryNode" id="261" parent_id="249">
+      <children/>
+      <hierarchy name="Point 0/11" locked="0" hidden="0"/>
+      <point latitude="49.362056485" longitude="23.566798342"/>
+    </object>
+    <object class="WED_ForestRing" id="263" parent_id="262">
+      <children>
+        <child id="264"/>
+        <child id="265"/>
+        <child id="266"/>
+        <child id="267"/>
+      </children>
+      <hierarchy name="Ring" locked="0" hidden="0"/>
+    </object>
+    <object class="WED_SimpleBoundaryNode" id="265" parent_id="263">
+      <children/>
+      <hierarchy name="Point 0/1" locked="0" hidden="0"/>
+      <point latitude="49.361902532" longitude="23.566280895"/>
+    </object>
+    <object class="WED_SimpleBoundaryNode" id="267" parent_id="263">
+      <children/>
+      <hierarchy name="Point 0/3" locked="0" hidden="0"/>
+      <point latitude="49.362271472" longitude="23.565856891"/>
+    </object>
+    <object class="WED_ForestRing" id="269" parent_id="268">
+      <children>
+        <child id="270"/>
+        <child id="271"/>
+        <child id="272"/>
+        <child id="273"/>
+        <child id="274"/>
+        <child id="275"/>
+        <child id="276"/>
+        <child id="277"/>
+        <child id="278"/>
+      </children>
+      <hierarchy name="Ring" locked="0" hidden="0"/>
+    </object>
+    <object class="WED_SimpleBoundaryNode" id="271" parent_id="269">
+      <children/>
+      <hierarchy name="Point 0/1" locked="0" hidden="0"/>
+      <point latitude="49.362929313" longitude="23.566719243"/>
+    </object>
+    <object class="WED_SimpleBoundaryNode" id="273" parent_id="269">
+      <children/>
+      <hierarchy name="Point 0/3" locked="0" hidden="0"/>
+      <point latitude="49.363025264" longitude="23.566962696"/>
+    </object>
+    <object class="WED_SimpleBoundaryNode" id="275" parent_id="269">
+      <children/>
+      <hierarchy name="Point 0/5" locked="0" hidden="0"/>
+      <point latitude="49.363192494" longitude="23.566839571"/>
+    </object>
+    <object class="WED_SimpleBoundaryNode" id="277" parent_id="269">
+      <children/>
+      <hierarchy name="Point 0/7" locked="0" hidden="0"/>
+      <point latitude="49.363170562" longitude="23.566558341"/>
+    </object>
+    <object class="WED_LinePlacement" id="279" parent_id="280">
+      <children>
+        <child id="281"/>
+        <child id="282"/>
+        <child id="283"/>
+      </children>
+      <hierarchy name="6m.lin" locked="0" hidden="0"/>
+      <line_placement closed="0" resource="lib/airport/ground/roads/asphalt/6m.lin"/>
+    </object>
+    <object class="WED_SimpleBoundaryNode" id="281" parent_id="279">
+      <children/>
+      <hierarchy name="Point 0/0" locked="0" hidden="0"/>
+      <point latitude="49.362326621" longitude="23.565582519"/>
+    </object>
+    <object class="WED_SimpleBoundaryNode" id="283" parent_id="279">
+      <children/>
+      <hierarchy name="Point 0/2" locked="0" hidden="0"/>
+      <point latitude="49.361315031" longitude="23.567035101"/>
+    </object>
+    <object class="WED_Group" id="285" parent_id="5">
+      <children>
+        <child id="284"/>
+        <child id="291"/>
+        <child id="297"/>
+        <child id="303"/>
+        <child id="309"/>
+        <child id="315"/>
+        <child id="321"/>
+        <child id="327"/>
+        <child id="333"/>
+        <child id="339"/>
+        <child id="345"/>
+        <child id="351"/>
+        <child id="357"/>
+        <child id="363"/>
+      </children>
+      <hierarchy name="Orthophotos" locked="0" hidden="0"/>
+    </object>
+    <object class="WED_TextureNode" id="287" parent_id="286">
+      <children/>
+      <hierarchy name="Point 0/0" locked="0" hidden="0"/>
+      <point latitude="49.364023560" longitude="23.567192523"/>
+      <texture_node s="0.4000" t="0.0500"/>
+    </object>
+    <object class="WED_TextureNode" id="289" parent_id="286">
+      <children/>
+      <hierarchy name="Point 0/2" locked="0" hidden="0"/>
+      <point latitude="49.363941988" longitude="23.567208990"/>
+      <texture_node s="0.5500" t="0.3000"/>
+    </object>
+    <object class="WED_DrapedOrthophoto" id="291" parent_id="285">
+      <children>
+        <child id="292"/>
+      </children>
+      <hierarchy name="markings.pol" locked="0" hidden="0"/>
+      <draped_orthophoto heading="-57.0" resource="lib/airport/markings/grass_runway/markings.pol" decal="" tex_top="0.3000" tex_bottom="0.0500" tex_left="0.4000" tex_right="0.5500"/>
+    </object>
+    <object class="WED_TextureNode" id="293" parent_id="292">
+      <children/>
+      <hierarchy name="Point 0/0" locked="0" hidden="0"/>
+      <point latitude="49.364192913" longitude="23.567360729"/>
+      <texture_node s="0.4000" t="0.0500"/>
+    </object>
+    <object class="WED_TextureNode" id="295" parent_id="292">
+      <children/>
+      <hierarchy name="Point 0/2" locked="0" hidden="0"/>
+      <point latitude="49.364111108" longitude="23.567377195"/>
+      <texture_node s="0.5500" t="0.3000"/>
+    </object>
+    <object class="WED_DrapedOrthophoto" id="297" parent_id="285">
+      <children>
+        <child id="298"/>
+      </children>
+      <hierarchy name="markings.pol" locked="0" hidden="0"/>
+      <draped_orthophoto heading="0.0" resource="lib/airport/markings/grass_runway/markings.pol" decal="" tex_top="0.2000" tex_bottom="0.0" tex_left="0.9000" tex_right="0.9500"/>
+    </object>
+    <object class="WED_TextureNode" id="299" parent_id="298">
+      <children/>
+      <hierarchy name="Point 0/0" locked="0" hidden="0"/>
+      <point latitude="49.370360626" longitude="23.571890244"/>
+      <texture_node s="0.9000" t="0.0"/>
+    </object>
+    <object class="WED_TextureNode" id="301" parent_id="298">
+      <children/>
+      <hierarchy name="Point 0/2" locked="0" hidden="0"/>
+      <point latitude="49.370464418" longitude="23.571955898"/>
+      <texture_node s="0.9500" t="0.2000"/>
+    </object>
+    <object class="WED_DrapedOrthophoto" id="303" parent_id="285">
+      <children>
+        <child id="304"/>
+      </children>
+      <hierarchy name="markings.pol" locked="0" hidden="0"/>
+      <draped_orthophoto heading="0.0" resource="lib/airport/markings/grass_runway/markings.pol" decal="" tex_top="0.2000" tex_bottom="0.0" tex_left="0.9000" tex_right="0.9500"/>
+    </object>
+    <object class="WED_TextureNode" id="305" parent_id="304">
+      <children/>
+      <hierarchy name="Point 0/0" locked="0" hidden="0"/>
+      <point latitude="49.370378537" longitude="23.571856233"/>
+      <texture_node s="0.9000" t="0.0"/>
+    </object>
+    <object class="WED_TextureNode" id="307" parent_id="304">
+      <children/>
+      <hierarchy name="Point 0/2" locked="0" hidden="0"/>
+      <point latitude="49.370482329" longitude="23.571921888"/>
+      <texture_node s="0.9500" t="0.2000"/>
+    </object>
+    <object class="WED_DrapedOrthophoto" id="309" parent_id="285">
+      <children>
+        <child id="310"/>
+      </children>
+      <hierarchy name="markings.pol" locked="0" hidden="0"/>
+      <draped_orthophoto heading="0.0" resource="lib/airport/markings/grass_runway/markings.pol" decal="" tex_top="0.2000" tex_bottom="0.0" tex_left="0.9000" tex_right="0.9500"/>
+    </object>
+    <object class="WED_TextureNode" id="311" parent_id="310">
+      <children/>
+      <hierarchy name="Point 0/0" locked="0" hidden="0"/>
+      <point latitude="49.370396090" longitude="23.571818932"/>
+      <texture_node s="0.9000" t="0.0"/>
+    </object>
+    <object class="WED_TextureNode" id="313" parent_id="310">
+      <children/>
+      <hierarchy name="Point 0/2" locked="0" hidden="0"/>
+      <point latitude="49.370499882" longitude="23.571884586"/>
+      <texture_node s="0.9500" t="0.2000"/>
+    </object>
+    <object class="WED_DrapedOrthophoto" id="315" parent_id="285">
+      <children>
+        <child id="316"/>
+      </children>
+      <hierarchy name="markings.pol" locked="0" hidden="0"/>
+      <draped_orthophoto heading="0.0" resource="lib/airport/markings/grass_runway/markings.pol" decal="" tex_top="0.2000" tex_bottom="0.0" tex_left="0.9000" tex_right="0.9500"/>
+    </object>
+    <object class="WED_TextureNode" id="317" parent_id="316">
+      <children/>
+      <hierarchy name="Point 0/0" locked="0" hidden="0"/>
+      <point latitude="49.370417225" longitude="23.571767367"/>
+      <texture_node s="0.9000" t="0.0"/>
+    </object>
+    <object class="WED_TextureNode" id="319" parent_id="316">
+      <children/>
+      <hierarchy name="Point 0/2" locked="0" hidden="0"/>
+      <point latitude="49.370521017" longitude="23.571833022"/>
+      <texture_node s="0.9500" t="0.2000"/>
+    </object>
+    <object class="WED_DrapedOrthophoto" id="321" parent_id="285">
+      <children>
+        <child id="322"/>
+      </children>
+      <hierarchy name="markings.pol" locked="0" hidden="0"/>
+      <draped_orthophoto heading="0.0" resource="lib/airport/markings/grass_runway/markings.pol" decal="" tex_top="0.2000" tex_bottom="0.0" tex_left="0.9000" tex_right="0.9500"/>
+    </object>
+    <object class="WED_TextureNode" id="323" parent_id="322">
+      <children/>
+      <hierarchy name="Point 0/0" locked="0" hidden="0"/>
+      <point latitude="49.370435494" longitude="23.571728968"/>
+      <texture_node s="0.9000" t="0.0"/>
+    </object>
+    <object class="WED_TextureNode" id="325" parent_id="322">
+      <children/>
+      <hierarchy name="Point 0/2" locked="0" hidden="0"/>
+      <point latitude="49.370539287" longitude="23.571794623"/>
+      <texture_node s="0.9500" t="0.2000"/>
+    </object>
+    <object class="WED_DrapedOrthophoto" id="327" parent_id="285">
+      <children>
+        <child id="328"/>
+      </children>
+      <hierarchy name="markings.pol" locked="0" hidden="0"/>
+      <draped_orthophoto heading="0.0" resource="lib/airport/markings/grass_runway/markings.pol" decal="" tex_top="0.2000" tex_bottom="0.0" tex_left="0.9000" tex_right="0.9500"/>
+    </object>
+    <object class="WED_TextureNode" id="329" parent_id="328">
+      <children/>
+      <hierarchy name="Point 0/0" locked="0" hidden="0"/>
+      <point latitude="49.370451256" longitude="23.571693312"/>
+      <texture_node s="0.9000" t="0.0"/>
+    </object>
+    <object class="WED_TextureNode" id="331" parent_id="328">
+      <children/>
+      <hierarchy name="Point 0/2" locked="0" hidden="0"/>
+      <point latitude="49.370555048" longitude="23.571758967"/>
+      <texture_node s="0.9500" t="0.2000"/>
+    </object>
+    <object class="WED_DrapedOrthophoto" id="333" parent_id="285">
+      <children>
+        <child id="334"/>
+      </children>
+      <hierarchy name="markings.pol" locked="0" hidden="0"/>
+      <draped_orthophoto heading="0.0" resource="lib/airport/markings/grass_runway/markings.pol" decal="" tex_top="0.2000" tex_bottom="0.0" tex_left="0.9000" tex_right="0.9500"/>
+    </object>
+    <object class="WED_TextureNode" id="335" parent_id="334">
+      <children/>
+      <hierarchy name="Point 0/0" locked="0" hidden="0"/>
+      <point latitude="49.363934650" longitude="23.565102301"/>
+      <texture_node s="0.9000" t="0.0"/>
+    </object>
+    <object class="WED_TextureNode" id="337" parent_id="334">
+      <children/>
+      <hierarchy name="Point 0/2" locked="0" hidden="0"/>
+      <point latitude="49.364036902" longitude="23.565167947"/>
+      <texture_node s="0.9500" t="0.2000"/>
+    </object>
+    <object class="WED_DrapedOrthophoto" id="339" parent_id="285">
+      <children>
+        <child id="340"/>
+      </children>
+      <hierarchy name="markings.pol" locked="0" hidden="0"/>
+      <draped_orthophoto heading="0.0" resource="lib/airport/markings/grass_runway/markings.pol" decal="" tex_top="0.2000" tex_bottom="0.0" tex_left="0.9000" tex_right="0.9500"/>
+    </object>
+    <object class="WED_TextureNode" id="341" parent_id="340">
+      <children/>
+      <hierarchy name="Point 0/0" locked="0" hidden="0"/>
+      <point latitude="49.363952561" longitude="23.565066878"/>
+      <texture_node s="0.9000" t="0.0"/>
+    </object>
+    <object class="WED_TextureNode" id="343" parent_id="340">
+      <children/>
+      <hierarchy name="Point 0/2" locked="0" hidden="0"/>
+      <point latitude="49.364054813" longitude="23.565132525"/>
+      <texture_node s="0.9500" t="0.2000"/>
+    </object>
+    <object class="WED_TextureNode" id="344" parent_id="340">
+      <children/>
+      <hierarchy name="Point 0/3" locked="0" hidden="0"/>
+      <point latitude="49.363965057" longitude="23.565038694"/>
+      <texture_node s="0.9000" t="0.2000"/>
+    </object>
+    <object class="WED_DrapedOrthophoto" id="345" parent_id="285">
+      <children>
+        <child id="346"/>
+      </children>
+      <hierarchy name="markings.pol" locked="0" hidden="0"/>
+      <draped_orthophoto heading="0.0" resource="lib/airport/markings/grass_runway/markings.pol" decal="" tex_top="0.2000" tex_bottom="0.0" tex_left="0.9000" tex_right="0.9500"/>
+    </object>
+    <object class="WED_Ring" id="346" parent_id="345">
+      <children>
+        <child id="347"/>
+        <child id="348"/>
+        <child id="349"/>
+        <child id="350"/>
+      </children>
+      <hierarchy name="Ring" locked="0" hidden="0"/>
+    </object>
+    <object class="WED_TextureNode" id="347" parent_id="346">
+      <children/>
+      <hierarchy name="Point 0/0" locked="0" hidden="0"/>
+      <point latitude="49.363969274" longitude="23.565028020"/>
+      <texture_node s="0.9000" t="0.0"/>
+    </object>
+    <object class="WED_TextureNode" id="349" parent_id="346">
+      <children/>
+      <hierarchy name="Point 0/2" locked="0" hidden="0"/>
+      <point latitude="49.364071526" longitude="23.565093666"/>
+      <texture_node s="0.9500" t="0.2000"/>
+    </object>
+    <object class="WED_TextureNode" id="350" parent_id="346">
+      <children/>
+      <hierarchy name="Point 0/3" locked="0" hidden="0"/>
+      <point latitude="49.363981770" longitude="23.564999835"/>
+      <texture_node s="0.9000" t="0.2000"/>
+    </object>
+    <object class="WED_DrapedOrthophoto" id="351" parent_id="285">
+      <children>
+        <child id="352"/>
+      </children>
+      <hierarchy name="markings.pol" locked="0" hidden="0"/>
+      <draped_orthophoto heading="0.0" resource="lib/airport/markings/grass_runway/markings.pol" decal="" tex_top="0.2000" tex_bottom="0.0" tex_left="0.9000" tex_right="0.9500"/>
+    </object>
+    <object class="WED_TextureNode" id="353" parent_id="352">
+      <children/>
+      <hierarchy name="Point 0/0" locked="0" hidden="0"/>
+      <point latitude="49.363985987" longitude="23.564985369"/>
+      <texture_node s="0.9000" t="0.0"/>
+    </object>
+    <object class="WED_TextureNode" id="355" parent_id="352">
+      <children/>
+      <hierarchy name="Point 0/2" locked="0" hidden="0"/>
+      <point latitude="49.364088240" longitude="23.565051016"/>
+      <texture_node s="0.9500" t="0.2000"/>
+    </object>
+    <object class="WED_DrapedOrthophoto" id="357" parent_id="285">
+      <children>
+        <child id="358"/>
+      </children>
+      <hierarchy name="markings.pol" locked="0" hidden="0"/>
+      <draped_orthophoto heading="0.0" resource="lib/airport/markings/grass_runway/markings.pol" decal="" tex_top="0.2000" tex_bottom="0.0" tex_left="0.9000" tex_right="0.9500"/>
+    </object>
+    <object class="WED_TextureNode" id="359" parent_id="358">
+      <children/>
+      <hierarchy name="Point 0/0" locked="0" hidden="0"/>
+      <point latitude="49.364002701" longitude="23.564951249"/>
+      <texture_node s="0.9000" t="0.0"/>
+    </object>
+    <object class="WED_TextureNode" id="361" parent_id="358">
+      <children/>
+      <hierarchy name="Point 0/2" locked="0" hidden="0"/>
+      <point latitude="49.364104953" longitude="23.565016896"/>
+      <texture_node s="0.9500" t="0.2000"/>
+    </object>
+    <object class="WED_DrapedOrthophoto" id="363" parent_id="285">
+      <children>
+        <child id="364"/>
+      </children>
+      <hierarchy name="markings.pol" locked="0" hidden="0"/>
+      <draped_orthophoto heading="0.0" resource="lib/airport/markings/grass_runway/markings.pol" decal="" tex_top="0.2000" tex_bottom="0.0" tex_left="0.9000" tex_right="0.9500"/>
+    </object>
+    <object class="WED_TextureNode" id="365" parent_id="364">
+      <children/>
+      <hierarchy name="Point 0/0" locked="0" hidden="0"/>
+      <point latitude="49.364020033" longitude="23.564915234"/>
+      <texture_node s="0.9000" t="0.0"/>
+    </object>
+    <object class="WED_TextureNode" id="367" parent_id="364">
+      <children/>
+      <hierarchy name="Point 0/2" locked="0" hidden="0"/>
+      <point latitude="49.364122285" longitude="23.564980880"/>
+      <texture_node s="0.9500" t="0.2000"/>
+    </object>
+    <object class="WED_PolygonPlacement" id="369" parent_id="370">
+      <children>
+        <child id="371"/>
+      </children>
+      <hierarchy name="grass_lawn_tracks_1.pol" locked="0" hidden="0"/>
+      <polygon_placement heading="35.00" resource="lib/airport/ground/terrain/grass_lawn_tracks_1.pol"/>
+    </object>
+    <object class="WED_Ring" id="371" parent_id="369">
+      <children>
+        <child id="372"/>
+        <child id="373"/>
+        <child id="374"/>
+        <child id="375"/>
+        <child id="376"/>
+        <child id="377"/>
+      </children>
+      <hierarchy name="Ring" locked="0" hidden="0"/>
+    </object>
+    <object class="WED_SimpleBoundaryNode" id="373" parent_id="371">
+      <children/>
+      <hierarchy name="Point 0/1" locked="0" hidden="0"/>
+      <point latitude="49.364356872" longitude="23.567973512"/>
+    </object>
+    <object class="WED_SimpleBoundaryNode" id="375" parent_id="371">
+      <children/>
+      <hierarchy name="Point 0/3" locked="0" hidden="0"/>
+      <point latitude="49.363125997" longitude="23.567188483"/>
+    </object>
+    <object class="WED_SimpleBoundaryNode" id="377" parent_id="371">
+      <children/>
+      <hierarchy name="Point 0/5" locked="0" hidden="0"/>
+      <point latitude="49.365323850" longitude="23.566972037"/>
+    </object>
+    <object class="WED_Ring" id="379" parent_id="378">
+      <children>
+        <child id="380"/>
+        <child id="381"/>
+        <child id="382"/>
+        <child id="383"/>
+        <child id="384"/>
+        <child id="385"/>
+        <child id="386"/>
+      </children>
+      <hierarchy name="Ring" locked="0" hidden="0"/>
+    </object>
+    <object class="WED_SimpleBoundaryNode" id="381" parent_id="379">
+      <children/>
+      <hierarchy name="Point 0/1" locked="0" hidden="0"/>
+      <point latitude="49.365230607" longitude="23.567364967"/>
+    </object>
+    <object class="WED_SimpleBoundaryNode" id="383" parent_id="379">
+      <children/>
+      <hierarchy name="Point 0/3" locked="0" hidden="0"/>
+      <point latitude="49.369020403" longitude="23.570524792"/>
+    </object>
+    <object class="WED_SimpleBoundaryNode" id="384" parent_id="379">
+      <children/>
+      <hierarchy name="Point 0/4" locked="0" hidden="0"/>
+      <point latitude="49.368898453" longitude="23.570460155"/>
+    </object>
+    <object class="WED_SimpleBoundaryNode" id="386" parent_id="379">
+      <children/>
+      <hierarchy name="Point 0/6" locked="0" hidden="0"/>
+      <point latitude="49.368640485" longitude="23.570539165"/>
+    </object>
+    <object class="WED_Group" id="388" parent_id="5">
+      <children>
+        <child id="387"/>
+        <child id="442"/>
+        <child id="443"/>
+        <child id="444"/>
+        <child id="445"/>
+        <child id="446"/>
+        <child id="447"/>
+        <child id="448"/>
+        <child id="449"/>
+        <child id="450"/>
+        <child id="451"/>
+        <child id="452"/>
+        <child id="453"/>
+        <child id="454"/>
+        <child id="455"/>
+        <child id="456"/>
+        <child id="457"/>
+        <child id="458"/>
+        <child id="459"/>
+        <child id="460"/>
+        <child id="461"/>
+        <child id="462"/>
+        <child id="463"/>
+        <child id="464"/>
+        <child id="465"/>
+        <child id="466"/>
+        <child id="467"/>
+        <child id="468"/>
+        <child id="469"/>
+        <child id="470"/>
+        <child id="471"/>
+        <child id="472"/>
+        <child id="473"/>
+        <child id="474"/>
+        <child id="475"/>
+        <child id="476"/>
+        <child id="477"/>
+        <child id="478"/>
+        <child id="479"/>
+        <child id="480"/>
+        <child id="481"/>
+        <child id="482"/>
+        <child id="483"/>
+        <child id="484"/>
+        <child id="485"/>
+        <child id="486"/>
+        <child id="487"/>
+        <child id="488"/>
+        <child id="489"/>
+        <child id="490"/>
+        <child id="491"/>
+        <child id="492"/>
+      </children>
+      <hierarchy name="Terrain FX" locked="0" hidden="0"/>
+    </object>
+    <object class="WED_SimpleBoundaryNode" id="390" parent_id="389">
+      <children/>
+      <hierarchy name="Point 0/0" locked="0" hidden="0"/>
+      <point latitude="49.370644494" longitude="23.573605144"/>
+    </object>
+    <object class="WED_SimpleBoundaryNode" id="392" parent_id="389">
+      <children/>
+      <hierarchy name="Point 0/2" locked="0" hidden="0"/>
+      <point latitude="49.361966925" longitude="23.561272073"/>
+    </object>
+    <object class="WED_Group" id="394" parent_id="5">
+      <children>
+        <child id="400"/>
+        <child id="501"/>
+        <child id="502"/>
+        <child id="503"/>
+        <child id="504"/>
+        <child id="497"/>
+        <child id="498"/>
+        <child id="499"/>
+        <child id="500"/>
+        <child id="505"/>
+        <child id="506"/>
+        <child id="494"/>
+        <child id="495"/>
+        <child id="496"/>
+        <child id="493"/>
+        <child id="401"/>
+        <child id="402"/>
+        <child id="403"/>
+        <child id="404"/>
+        <child id="405"/>
+        <child id="406"/>
+        <child id="407"/>
+        <child id="410"/>
+        <child id="411"/>
+        <child id="416"/>
+        <child id="417"/>
+        <child id="418"/>
+        <child id="419"/>
+        <child id="420"/>
+        <child id="421"/>
+        <child id="422"/>
+        <child id="423"/>
+        <child id="424"/>
+        <child id="425"/>
+        <child id="426"/>
+      </children>
+      <hierarchy name="Objects" locked="0" hidden="0"/>
+    </object>
+    <object class="WED_ObjPlacement" id="400" parent_id="394">
+      <children/>
+      <hierarchy name="drohobych_tower.obj" locked="0" hidden="0"/>
+      <point latitude="49.362146336" longitude="23.565418509" heading="27.00"/>
+      <obj_placement custom_msl="0" msl="0.0" resource="objects/drohobych_tower.obj" show_level="1 Default"/>
+    </object>
+    <object class="WED_ObjPlacement" id="402" parent_id="394">
+      <children/>
+      <hierarchy name="traffic_cone_stack_1.obj" locked="0" hidden="0"/>
+      <point latitude="49.362052601" longitude="23.565464506" heading="0.0"/>
+      <obj_placement custom_msl="0" msl="0.0" resource="lib/airport/Ramp_Equipment/traffic_cone_stack_1.obj" show_level="2 A lot"/>
+    </object>
+    <object class="WED_ObjPlacement" id="404" parent_id="394">
+      <children/>
+      <hierarchy name="car_static.obj" locked="0" hidden="0"/>
+      <point latitude="49.362308975" longitude="23.565396290" heading="122.39"/>
+      <obj_placement custom_msl="0" msl="0.0" resource="lib/cars/car_static.obj" show_level="2 A lot"/>
+    </object>
+    <object class="WED_ObjPlacement" id="406" parent_id="394">
+      <children/>
+      <hierarchy name="Fuel_Truck_Small.obj" locked="0" hidden="0"/>
+      <point latitude="49.361866224" longitude="23.565187971" heading="211.53"/>
+      <obj_placement custom_msl="0" msl="0.0" resource="lib/airport/Common_Elements/Vehicles/Fuel_Truck_Small.obj" show_level="2 A lot"/>
+    </object>
+    <object class="WED_ObjPlacement" id="410" parent_id="394">
+      <children/>
+      <hierarchy name="barrel_open_02.obj" locked="0" hidden="0"/>
+      <point latitude="49.364181377" longitude="23.567677210" heading="0.0"/>
+      <obj_placement custom_msl="0" msl="0.0" resource="lib/industrial_area/goods/barrel_open_02.obj" show_level="1 Default"/>
+    </object>
+    <object class="WED_ObjPlacement" id="416" parent_id="394">
+      <children/>
+      <hierarchy name="Chocks_1.obj" locked="0" hidden="0"/>
+      <point latitude="49.364091983" longitude="23.567339511" heading="0.0"/>
+      <obj_placement custom_msl="0" msl="0.0" resource="lib/airport/Ramp_Equipment/Chocks_1.obj" show_level="1 Default"/>
+    </object>
+    <object class="WED_ObjPlacement" id="417" parent_id="394">
+      <children/>
+      <hierarchy name="Chocks_3.obj" locked="0" hidden="0"/>
+      <point latitude="49.364166613" longitude="23.567437324" heading="0.0"/>
+      <obj_placement custom_msl="0" msl="0.0" resource="lib/airport/Ramp_Equipment/Chocks_3.obj" show_level="1 Default"/>
+    </object>
+    <object class="WED_ObjPlacement" id="418" parent_id="394">
+      <children/>
+      <hierarchy name="Chocks_2.obj" locked="0" hidden="0"/>
+      <point latitude="49.363942736" longitude="23.567179838" heading="90.00"/>
+      <obj_placement custom_msl="0" msl="0.0" resource="lib/airport/Ramp_Equipment/Chocks_2.obj" show_level="1 Default"/>
+    </object>
+    <object class="WED_ObjPlacement" id="420" parent_id="394">
+      <children/>
+      <hierarchy name="barrel_avgas_2.obj" locked="0" hidden="0"/>
+      <point latitude="49.364242086" longitude="23.567743782" heading="0.0"/>
+      <obj_placement custom_msl="0" msl="0.0" resource="lib/airport/Common_Elements/Fuel_Storage/barrel_avgas_2.obj" show_level="1 Default"/>
+    </object>
+    <object class="WED_ObjPlacement" id="421" parent_id="394">
+      <children/>
+      <hierarchy name="White_Black_Bent_1.obj" locked="0" hidden="0"/>
+      <point latitude="49.366494932" longitude="23.567398457" heading="307.77"/>
+      <obj_placement custom_msl="0" msl="0.0" resource="lib/airport/Common_Elements/Runway_Markers/Sheet_Metal/White_Black_Bent_1.obj" show_level="1 Default"/>
+    </object>
+    <object class="WED_ObjPlacement" id="422" parent_id="394">
+      <children/>
+      <hierarchy name="White_Black_Bent_1.obj" locked="0" hidden="0"/>
+      <point latitude="49.367676592" longitude="23.568654290" heading="307.77"/>
+      <obj_placement custom_msl="0" msl="0.0" resource="lib/airport/Common_Elements/Runway_Markers/Sheet_Metal/White_Black_Bent_1.obj" show_level="1 Default"/>
+    </object>
+    <object class="WED_ObjPlacement" id="423" parent_id="394">
+      <children/>
+      <hierarchy name="White_Black_Bent_1.obj" locked="0" hidden="0"/>
+      <point latitude="49.368560600" longitude="23.569574424" heading="307.77"/>
+      <obj_placement custom_msl="0" msl="0.0" resource="lib/airport/Common_Elements/Runway_Markers/Sheet_Metal/White_Black_Bent_1.obj" show_level="1 Default"/>
+    </object>
+    <object class="WED_ObjPlacement" id="424" parent_id="394">
+      <children/>
+      <hierarchy name="White_Black_Bent_1.obj" locked="0" hidden="0"/>
+      <point latitude="49.369447940" longitude="23.570507631" heading="307.77"/>
+      <obj_placement custom_msl="0" msl="0.0" resource="lib/airport/Common_Elements/Runway_Markers/Sheet_Metal/White_Black_Bent_1.obj" show_level="1 Default"/>
+    </object>
+    <object class="WED_ObjPlacement" id="426" parent_id="394">
+      <children/>
+      <hierarchy name="beacon_airport_big.obj" locked="0" hidden="0"/>
+      <point latitude="49.362288307" longitude="23.565941677" heading="310.63"/>
+      <obj_placement custom_msl="0" msl="0.0" resource="lib/airport/beacons/beacon_airport_big.obj" show_level="1 Default"/>
+    </object>
+    <object class="WED_Group" id="428" parent_id="5">
+      <children>
+        <child id="435"/>
+      </children>
+      <hierarchy name="Facades" locked="0" hidden="0"/>
+    </object>
+    <object class="WED_FacadeRing" id="436" parent_id="435">
+      <children>
+        <child id="437"/>
+        <child id="438"/>
+        <child id="439"/>
+        <child id="440"/>
+        <child id="441"/>
+      </children>
+      <hierarchy name="Ring" locked="0" hidden="0"/>
+    </object>
+    <object class="WED_FacadeNode" id="438" parent_id="436">
+      <children/>
+      <hierarchy name="Point 0/1" locked="0" hidden="0"/>
+      <point latitude="49.365170033" longitude="23.567308640" split="0" ctrl_latitude_lo="0.0" ctrl_longitude_lo="0.0" ctrl_latitude_hi="0.0" ctrl_longitude_hi="0.0"/>
+      <facade_node wall_type="Wall 1"/>
+    </object>
+    <object class="WED_FacadeNode" id="440" parent_id="436">
+      <children/>
+      <hierarchy name="Point 0/3" locked="0" hidden="0"/>
+      <point latitude="49.363130689" longitude="23.567216709" split="0" ctrl_latitude_lo="0.0" ctrl_longitude_lo="0.0" ctrl_latitude_hi="0.0" ctrl_longitude_hi="0.0"/>
+      <facade_node wall_type="Wall 1"/>
+    </object>
+    <object class="WED_ObjPlacement" id="442" parent_id="388">
+      <children/>
+      <hierarchy name="spot_2.obj" locked="0" hidden="0"/>
+      <point latitude="49.363331490" longitude="23.566793270" heading="0.0"/>
+      <obj_placement custom_msl="0" msl="0.0" resource="lib/airport/ground/terrain_FX/lawn_tracks/spot_2.obj" show_level="1 Default"/>
+    </object>
+    <object class="WED_ObjPlacement" id="444" parent_id="388">
+      <children/>
+      <hierarchy name="single_6.obj" locked="0" hidden="0"/>
+      <point latitude="49.361936966" longitude="23.561290220" heading="39.52"/>
+      <obj_placement custom_msl="0" msl="0.0" resource="lib/airport/ground/terrain_FX/lawn_tracks/single_6.obj" show_level="1 Default"/>
+    </object>
+    <object class="WED_ObjPlacement" id="446" parent_id="388">
+      <children/>
+      <hierarchy name="single_6.obj" locked="0" hidden="0"/>
+      <point latitude="49.361870714" longitude="23.561438124" heading="42.52"/>
+      <obj_placement custom_msl="0" msl="0.0" resource="lib/airport/ground/terrain_FX/lawn_tracks/single_6.obj" show_level="1 Default"/>
+    </object>
+    <object class="WED_ObjPlacement" id="448" parent_id="388">
+      <children/>
+      <hierarchy name="single_4.obj" locked="0" hidden="0"/>
+      <point latitude="49.371504108" longitude="23.572048960" heading="38.52"/>
+      <obj_placement custom_msl="0" msl="0.0" resource="lib/airport/ground/terrain_FX/lawn_tracks/single_4.obj" show_level="1 Default"/>
+    </object>
+    <object class="WED_ObjPlacement" id="450" parent_id="388">
+      <children/>
+      <hierarchy name="single_6.obj" locked="0" hidden="0"/>
+      <point latitude="49.371443422" longitude="23.572135702" heading="23.52"/>
+      <obj_placement custom_msl="0" msl="0.0" resource="lib/airport/ground/terrain_FX/lawn_tracks/single_6.obj" show_level="1 Default"/>
+    </object>
+    <object class="WED_ObjPlacement" id="452" parent_id="388">
+      <children/>
+      <hierarchy name="single_4.obj" locked="0" hidden="0"/>
+      <point latitude="49.371381797" longitude="23.572322014" heading="33.52"/>
+      <obj_placement custom_msl="0" msl="0.0" resource="lib/airport/ground/terrain_FX/lawn_tracks/single_4.obj" show_level="1 Default"/>
+    </object>
+    <object class="WED_ObjPlacement" id="454" parent_id="388">
+      <children/>
+      <hierarchy name="single_6.obj" locked="0" hidden="0"/>
+      <point latitude="49.371315184" longitude="23.572402495" heading="42.52"/>
+      <obj_placement custom_msl="0" msl="0.0" resource="lib/airport/ground/terrain_FX/lawn_tracks/single_6.obj" show_level="1 Default"/>
+    </object>
+    <object class="WED_ObjPlacement" id="456" parent_id="388">
+      <children/>
+      <hierarchy name="single_6.obj" locked="0" hidden="0"/>
+      <point latitude="49.361589479" longitude="23.562163441" heading="217.52"/>
+      <obj_placement custom_msl="0" msl="0.0" resource="lib/airport/ground/terrain_FX/lawn_tracks/single_6.obj" show_level="1 Default"/>
+    </object>
+    <object class="WED_ObjPlacement" id="458" parent_id="388">
+      <children/>
+      <hierarchy name="single_6.obj" locked="0" hidden="0"/>
+      <point latitude="49.370683667" longitude="23.571970111" heading="227.52"/>
+      <obj_placement custom_msl="0" msl="0.0" resource="lib/airport/ground/terrain_FX/lawn_tracks/single_6.obj" show_level="1 Default"/>
+    </object>
+    <object class="WED_ObjPlacement" id="460" parent_id="388">
+      <children/>
+      <hierarchy name="single_6.obj" locked="0" hidden="0"/>
+      <point latitude="49.361533420" longitude="23.562288591" heading="223.52"/>
+      <obj_placement custom_msl="0" msl="0.0" resource="lib/airport/ground/terrain_FX/lawn_tracks/single_6.obj" show_level="1 Default"/>
+    </object>
+    <object class="WED_ObjPlacement" id="462" parent_id="388">
+      <children/>
+      <hierarchy name="single_6.obj" locked="0" hidden="0"/>
+      <point latitude="49.370622512" longitude="23.572106638" heading="222.52"/>
+      <obj_placement custom_msl="0" msl="0.0" resource="lib/airport/ground/terrain_FX/lawn_tracks/single_6.obj" show_level="1 Default"/>
+    </object>
+    <object class="WED_ObjPlacement" id="464" parent_id="388">
+      <children/>
+      <hierarchy name="single_6.obj" locked="0" hidden="0"/>
+      <point latitude="49.361462071" longitude="23.562447872" heading="224.52"/>
+      <obj_placement custom_msl="0" msl="0.0" resource="lib/airport/ground/terrain_FX/lawn_tracks/single_6.obj" show_level="1 Default"/>
+    </object>
+    <object class="WED_ObjPlacement" id="466" parent_id="388">
+      <children/>
+      <hierarchy name="single_6.obj" locked="0" hidden="0"/>
+      <point latitude="49.370479200" longitude="23.572173148" heading="228.52"/>
+      <obj_placement custom_msl="0" msl="0.0" resource="lib/airport/ground/terrain_FX/lawn_tracks/single_6.obj" show_level="1 Default"/>
+    </object>
+    <object class="WED_ObjPlacement" id="468" parent_id="388">
+      <children/>
+      <hierarchy name="single_6.obj" locked="0" hidden="0"/>
+      <point latitude="49.368428213" longitude="23.570006836" heading="29.52"/>
+      <obj_placement custom_msl="0" msl="0.0" resource="lib/airport/ground/terrain_FX/lawn_tracks/single_6.obj" show_level="1 Default"/>
+    </object>
+    <object class="WED_ObjPlacement" id="470" parent_id="388">
+      <children/>
+      <hierarchy name="single_6.obj" locked="0" hidden="0"/>
+      <point latitude="49.364124697" longitude="23.565461337" heading="216.52"/>
+      <obj_placement custom_msl="0" msl="0.0" resource="lib/airport/ground/terrain_FX/lawn_tracks/single_6.obj" show_level="1 Default"/>
+    </object>
+    <object class="WED_ObjPlacement" id="472" parent_id="388">
+      <children/>
+      <hierarchy name="single_6.obj" locked="0" hidden="0"/>
+      <point latitude="49.361390723" longitude="23.562607154" heading="212.52"/>
+      <obj_placement custom_msl="0" msl="0.0" resource="lib/airport/ground/terrain_FX/lawn_tracks/single_6.obj" show_level="1 Default"/>
+    </object>
+    <object class="WED_ObjPlacement" id="474" parent_id="388">
+      <children/>
+      <hierarchy name="single_6.obj" locked="0" hidden="0"/>
+      <point latitude="49.365001782" longitude="23.566622381" heading="200.52"/>
+      <obj_placement custom_msl="0" msl="0.0" resource="lib/airport/ground/terrain_FX/lawn_tracks/single_6.obj" show_level="1 Default"/>
+    </object>
+    <object class="WED_ObjPlacement" id="476" parent_id="388">
+      <children/>
+      <hierarchy name="single_6.obj" locked="0" hidden="0"/>
+      <point latitude="49.361334664" longitude="23.562732303" heading="210.52"/>
+      <obj_placement custom_msl="0" msl="0.0" resource="lib/airport/ground/terrain_FX/lawn_tracks/single_6.obj" show_level="1 Default"/>
+    </object>
+    <object class="WED_ObjPlacement" id="478" parent_id="388">
+      <children/>
+      <hierarchy name="single_6.obj" locked="0" hidden="0"/>
+      <point latitude="49.364940627" longitude="23.566758908" heading="208.52"/>
+      <obj_placement custom_msl="0" msl="0.0" resource="lib/airport/ground/terrain_FX/lawn_tracks/single_6.obj" show_level="1 Default"/>
+    </object>
+    <object class="WED_ObjPlacement" id="480" parent_id="388">
+      <children/>
+      <hierarchy name="single_4.obj" locked="0" hidden="0"/>
+      <point latitude="49.361288328" longitude="23.562884483" heading="217.52"/>
+      <obj_placement custom_msl="0" msl="0.0" resource="lib/airport/ground/terrain_FX/lawn_tracks/single_4.obj" show_level="1 Default"/>
+    </object>
+    <object class="WED_ObjPlacement" id="482" parent_id="388">
+      <children/>
+      <hierarchy name="single_6.obj" locked="0" hidden="0"/>
+      <point latitude="49.364879471" longitude="23.566895435" heading="229.52"/>
+      <obj_placement custom_msl="0" msl="0.0" resource="lib/airport/ground/terrain_FX/lawn_tracks/single_6.obj" show_level="1 Default"/>
+    </object>
+    <object class="WED_ObjPlacement" id="484" parent_id="388">
+      <children/>
+      <hierarchy name="single_6.obj" locked="0" hidden="0"/>
+      <point latitude="49.361222545" longitude="23.562982603" heading="227.52"/>
+      <obj_placement custom_msl="0" msl="0.0" resource="lib/airport/ground/terrain_FX/lawn_tracks/single_6.obj" show_level="1 Default"/>
+    </object>
+    <object class="WED_ObjPlacement" id="486" parent_id="388">
+      <children/>
+      <hierarchy name="single_6.obj" locked="0" hidden="0"/>
+      <point latitude="49.364823412" longitude="23.567020585" heading="211.52"/>
+      <obj_placement custom_msl="0" msl="0.0" resource="lib/airport/ground/terrain_FX/lawn_tracks/single_6.obj" show_level="1 Default"/>
+    </object>
+    <object class="WED_ObjPlacement" id="488" parent_id="388">
+      <children/>
+      <hierarchy name="single_6.obj" locked="0" hidden="0"/>
+      <point latitude="49.361161390" longitude="23.563119130" heading="214.52"/>
+      <obj_placement custom_msl="0" msl="0.0" resource="lib/airport/ground/terrain_FX/lawn_tracks/single_6.obj" show_level="1 Default"/>
+    </object>
+    <object class="WED_ObjPlacement" id="490" parent_id="388">
+      <children/>
+      <hierarchy name="single_6.obj" locked="0" hidden="0"/>
+      <point latitude="49.364772449" longitude="23.567134358" heading="207.52"/>
+      <obj_placement custom_msl="0" msl="0.0" resource="lib/airport/ground/terrain_FX/lawn_tracks/single_6.obj" show_level="1 Default"/>
+    </object>
+    <object class="WED_ObjPlacement" id="492" parent_id="388">
+      <children/>
+      <hierarchy name="single_6.obj" locked="0" hidden="0"/>
+      <point latitude="49.361105331" longitude="23.563244280" heading="225.52"/>
+      <obj_placement custom_msl="0" msl="0.0" resource="lib/airport/ground/terrain_FX/lawn_tracks/single_6.obj" show_level="1 Default"/>
+    </object>
+    <object class="WED_ObjPlacement" id="494" parent_id="394">
+      <children/>
+      <hierarchy name="drohobych_shed_corrugated.obj" locked="0" hidden="0"/>
+      <point latitude="49.361988662" longitude="23.565558104" heading="48.00"/>
+      <obj_placement custom_msl="0" msl="0.0" resource="objects/drohobych_shed_corrugated.obj" show_level="1 Default"/>
+    </object>
+    <object class="WED_ObjPlacement" id="496" parent_id="394">
+      <children/>
+      <hierarchy name="drohobych_para_rack.obj" locked="0" hidden="0"/>
+      <point latitude="49.362045328" longitude="23.565446436" heading="138.00"/>
+      <obj_placement custom_msl="0" msl="0.0" resource="objects/drohobych_para_rack.obj" show_level="1 Default"/>
+    </object>
+    <object class="WED_ObjPlacement" id="498" parent_id="394">
+      <children/>
+      <hierarchy name="engine_heater_cart.obj" locked="0" hidden="0"/>
+      <point latitude="49.364175827" longitude="23.567527663" heading="181.64"/>
+      <obj_placement custom_msl="0" msl="0.0" resource="ua_af/gse/engine_heater_cart.obj" show_level="1 Default"/>
+    </object>
+    <object class="WED_ObjPlacement" id="500" parent_id="394">
+      <children/>
+      <hierarchy name="an2_towbar.obj" locked="0" hidden="0"/>
+      <point latitude="49.364002014" longitude="23.567118383" heading="333.80"/>
+      <obj_placement custom_msl="0" msl="0.0" resource="ua_af/gse/an2_towbar.obj" show_level="1 Default"/>
+    </object>
+    <object class="WED_ObjPlacement" id="505" parent_id="394">
+      <children/>
+      <hierarchy name="drohobych_gate.obj" locked="0" hidden="0"/>
+      <point latitude="49.361453612" longitude="23.566815146" heading="317.00"/>
+      <obj_placement custom_msl="0" msl="0.0" resource="objects/drohobych_gate.obj" show_level="1 Default"/>
+    </object>
+    <object class="WED_ObjPlacement" id="506" parent_id="394">
+      <children/>
+      <hierarchy name="rw_posts_stack.obj" locked="0" hidden="0"/>
+      <point latitude="49.363875700" longitude="23.567355100" heading="47.00"/>
+      <obj_placement custom_msl="0" msl="0.0" resource="ua_af/props/rw_posts_stack.obj" show_level="1 Default"/>
+    </object>
+    <object class="WED_ObjPlacement" id="501" parent_id="394">
+      <children/>
+      <hierarchy name="drohobych_long_grey.obj" locked="0" hidden="0"/>
+      <point latitude="49.361835000" longitude="23.565875000" heading="47.00"/>
+      <obj_placement custom_msl="0" msl="0.0" resource="objects/drohobych_long_grey.obj" show_level="1 Default"/>
+    </object>
+    <object class="WED_ObjPlacement" id="502" parent_id="394">
+      <children/>
+      <hierarchy name="drohobych_long_white.obj" locked="0" hidden="0"/>
+      <point latitude="49.361505000" longitude="23.566345000" heading="47.00"/>
+      <obj_placement custom_msl="0" msl="0.0" resource="objects/drohobych_long_white.obj" show_level="1 Default"/>
+    </object>
+    <object class="WED_ObjPlacement" id="503" parent_id="394">
+      <children/>
+      <hierarchy name="drohobych_hut_white.obj" locked="0" hidden="0"/>
+      <point latitude="49.361765000" longitude="23.566743000" heading="47.00"/>
+      <obj_placement custom_msl="0" msl="0.0" resource="objects/drohobych_hut_white.obj" show_level="1 Default"/>
+    </object>
+    <object class="WED_ObjPlacement" id="504" parent_id="394">
+      <children/>
+      <hierarchy name="drohobych_hut_plank.obj" locked="0" hidden="0"/>
+      <point latitude="49.361370000" longitude="23.566750000" heading="47.00"/>
+      <obj_placement custom_msl="0" msl="0.0" resource="objects/drohobych_hut_plank.obj" show_level="1 Default"/>
+    </object>
+  </objects>
+  <prefs>
+    <pref name="PropertyPane0/Closed">
+      <item value="6"/>
+      <item value="10"/>
+      <item value="11"/>
+      <item value="12"/>
+      <item value="16"/>
+      <item value="17"/>
+      <item value="18"/>
+      <item value="158"/>
+      <item value="181"/>
+      <item value="280"/>
+      <item value="285"/>
+      <item value="370"/>
+      <item value="388"/>
+      <item value="394"/>
+      <item value="428"/>
+    </pref>
+    <pref name="doc/export_target" value="7"/>
+    <pref name="doc/xml_compatibility" value="205"/>
+    <pref name="export/last" value="+40+020/+49+023.dsf"/>
+    <pref name="map/east" value="23.567923"/>
+    <pref name="map/navaid_map_vis" value="0"/>
+    <pref name="map/north" value="49.364594"/>
+    <pref name="map/obj_density" value="6"/>
+    <pref name="map/pavement_alpha" value="1"/>
+    <pref name="map/preview_vis" value="1"/>
+    <pref name="map/real_lines_vis" value="1"/>
+    <pref name="map/slippy_vis" value="2"/>
+    <pref name="map/south" value="49.363964"/>
+    <pref name="map/vertices_vis" value="1"/>
+    <pref name="map/west" value="23.566889"/>
+    <pref name="map/world_map_vis" value="1"/>
+    <pref name="map_Airport Beacon_Kind" value="133"/>
+    <pref name="map_Autogen_Autogen Height" value="10.000000"/>
+    <pref name="map_Autogen_Resource" value=""/>
+    <pref name="map_Boundary_.Markings" value=""/>
+    <pref name="map_Boundary_Lights" value=""/>
+    <pref name="map_Boundary_Markings" value=""/>
+    <pref name="map_Exclusion Polys_Exclusion" value=""/>
+    <pref name="map_Exclusion Zones_Exclusions" value=""/>
+    <pref name="map_Facades_Height" value="10.000000"/>
+    <pref name="map_Facades_Pick Walls" value="1"/>
+    <pref name="map_Facades_Resource" value="ua_af/fences/fence_mesh_yellow.fac"/>
+    <pref name="map_Forests_Density" value="1.000000"/>
+    <pref name="map_Forests_Resource" value="lib/vegetation/trees/deciduous/shrubs_medium.for"/>
+    <pref name="map_Helipad_Edge Lights" value="16"/>
+    <pref name="map_Helipad_Markings" value="131"/>
+    <pref name="map_Helipad_Roughness" value="0.000000"/>
+    <pref name="map_Helipad_Shoulder" value="86"/>
+    <pref name="map_Helipad_Surface" value="33"/>
+    <pref name="map_Hole_.Markings" value=""/>
+    <pref name="map_Hole_Lights" value=""/>
+    <pref name="map_Hole_Markings" value=""/>
+    <pref name="map_Light Fixture_Approach Angle" value="3.000000"/>
+    <pref name="map_Light Fixture_Fixture Type" value="63"/>
+    <pref name="map_Lines_Resource" value="lib/airport/ground/pavement_FX/taxiway_cracks/shoulder/4m.lin"/>
+    <pref name="map_Objects_Object" value="lib/industrial_area/construction/concrete_pipe_120cm_stack_1.obj"/>
+    <pref name="map_Objects_Show with" value="810"/>
+    <pref name="map_Objects_max Heading" value="0.000000"/>
+    <pref name="map_Objects_min Heading" value="0.000000"/>
+    <pref name="map_Polygons_Heading" value="0.000000"/>
+    <pref name="map_Polygons_Resource" value="lib/airport/ground/pavement/asphalt/patched.pol"/>
+    <pref name="map_Polygons_Use Texture Map - Orthophoto" value="0"/>
+    <pref name="map_Ramp Start_Airlines" value=""/>
+    <pref name="map_Ramp Start_Equipment Type" value=""/>
+    <pref name="map_Ramp Start_Ramp Operation Type" value="756"/>
+    <pref name="map_Ramp Start_Ramp Start Type" value="203"/>
+    <pref name="map_Ramp Start_Size" value="753"/>
+    <pref name="map_Roads_Layer" value="0"/>
+    <pref name="map_Roads_Name" value="N"/>
+    <pref name="map_Roads_Resource" value="lib/g10/roads.net"/>
+    <pref name="map_Roads_Slop" value="10"/>
+    <pref name="map_Roads_Type" value="100"/>
+    <pref name="map_Runway_Appch" value="81"/>
+    <pref name="map_Runway_Center" value="0"/>
+    <pref name="map_Runway_Dist" value="0"/>
+    <pref name="map_Runway_Edge" value="5"/>
+    <pref name="map_Runway_Marks" value="119"/>
+    <pref name="map_Runway_REIL" value="10"/>
+    <pref name="map_Runway_Rough" value="0.000000"/>
+    <pref name="map_Runway_Shoulder" value="86"/>
+    <pref name="map_Runway_Surface" value="33"/>
+    <pref name="map_Runway_TDZL" value="0"/>
+    <pref name="map_Sealane_Buoys" value="1"/>
+    <pref name="map_Shapes_Property Text" value=""/>
+    <pref name="map_Sign_Size" value="18"/>
+    <pref name="map_Sign_Style" value="24"/>
+    <pref name="map_Sign_Text" value="{@L}A"/>
+    <pref name="map_Strings_Resource" value="lib/g_buildings/nbg.generic.steep_roof.str"/>
+    <pref name="map_Strings_Spacing" value="5.000000"/>
+    <pref name="map_Taxi Routes_Allowed Vehicles" value="208"/>
+    <pref name="map_Taxi Routes_Arrival" value=""/>
+    <pref name="map_Taxi Routes_Departure" value=""/>
+    <pref name="map_Taxi Routes_ILS" value=""/>
+    <pref name="map_Taxi Routes_Name" value="N"/>
+    <pref name="map_Taxi Routes_Oneway" value="1"/>
+    <pref name="map_Taxi Routes_Runway" value="477"/>
+    <pref name="map_Taxi Routes_Size" value="753"/>
+    <pref name="map_Taxi Routes_Slop" value="10"/>
+    <pref name="map_Taxilines_.Markings" value=""/>
+    <pref name="map_Taxilines_Lights" value=""/>
+    <pref name="map_Taxilines_Markings" value=""/>
+    <pref name="map_Taxiway_.Markings" value=""/>
+    <pref name="map_Taxiway_Heading" value="0.000000"/>
+    <pref name="map_Taxiway_Lights" value=""/>
+    <pref name="map_Taxiway_Markings" value=""/>
+    <pref name="map_Taxiway_Pavement" value="26"/>
+    <pref name="map_Taxiway_Roughness" value="0.000000"/>
+    <pref name="map_Tower Viewpoint_Tower Height" value="25.000000"/>
+    <pref name="map_Truck Destination_Truck Types" value=""/>
+    <pref name="map_Truck Parking_." value="3"/>
+    <pref name="map_Truck Parking_Truck Type" value="218"/>
+    <pref name="map_Vertex_Show Node Numbers" value="0"/>
+    <pref name="map_Vertex_Snap To Vertices" value="1"/>
+    <pref name="map_Windsock_Lit" value="0"/>
+    <pref name="map_preview_window/camera_agl" value="14.014152"/>
+    <pref name="map_preview_window/camera_lat" value="49.363758"/>
+    <pref name="map_preview_window/camera_lon" value="23.566739"/>
+    <pref name="map_preview_window/camera_pitch" value="-21.600006"/>
+    <pref name="map_preview_window/camera_yaw" value="58.400089"/>
+    <pref name="map_preview_window/height" value="1369"/>
+    <pref name="map_preview_window/visible" value="0"/>
+    <pref name="map_preview_window/width" value="2560"/>
+    <pref name="map_preview_window/x_loc" value="-8"/>
+    <pref name="map_preview_window/y_loc" value="-8"/>
+    <pref name="window/height" value="1349"/>
+    <pref name="window/main_split" value="468"/>
+    <pref name="window/main_split2" value="1958"/>
+    <pref name="window/prev_split" value="658"/>
+    <pref name="window/prop_split" value="807"/>
+    <pref name="window/width" value="2560"/>
+    <pref name="window/x_loc" value="-8"/>
+    <pref name="window/y_loc" value="-8"/>
+  </prefs>
+</doc>

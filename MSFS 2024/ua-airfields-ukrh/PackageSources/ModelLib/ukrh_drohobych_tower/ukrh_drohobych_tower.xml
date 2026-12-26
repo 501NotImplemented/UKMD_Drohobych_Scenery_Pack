@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ModelInfo version="1.1" guid="{eb00b542-2b37-516d-8d8a-fe51aa602eaf}">
+	<LODS>
+		<LOD minSize="0" modelFile="ukrh_drohobych_tower_LOD0.gltf"/>
+	</LODS>
+</ModelInfo>
